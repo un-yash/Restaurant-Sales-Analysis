@@ -56,4 +56,4 @@ Purpose: To measure the average amount spent by each customer and understand ove
 
 ### SQL Analysis
 
-[View Customer Analysis SQL](./SQL/CUSTOMER%20ANALYSIS.sql)
+[View Customer Analysis SQL](https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/SQL/CUSTOMER%20ANALYSIS.sql)
