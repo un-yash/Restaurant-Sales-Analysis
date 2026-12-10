@@ -31,3 +31,29 @@ Purpose: To understand customer food preferences and identify the most popular c
 ### SQL Analysis
 
 [View Basic Analysis SQL](https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/SQL/BASIC%20ANALYSIS.sql)
+
+## 2. Customer Analysis
+
+### Business Objective
+To understand customer purchasing behaviour, identify high-value customers, and analyse customer spending patterns to support better customer retention and business growth strategies.
+
+### Business Problem
+Restaurant management wants to understand customer spending behaviour but lacks clear insights into which customers contribute the most revenue, how many customers make repeat purchases, and how much customers spend on average.
+
+### Business Questions
+
+**Q1. Who are the Top 10 Customers based on Total Spending?**
+
+Purpose: To identify high-value customers who contribute significantly to the restaurant's revenue.
+
+**Q2. Who are the Repeat Customers?**
+
+Purpose: To identify customers who have placed multiple orders and understand customer retention patterns.
+
+**Q3. What is the Average Spending per Customer?**
+
+Purpose: To measure the average amount spent by each customer and understand overall customer value.
+
+### SQL Analysis
+
+[View Customer Analysis SQL](./SQL/CUSTOMER%20ANALYSIS.sql)
