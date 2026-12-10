@@ -125,12 +125,39 @@ The following business questions are explored in this project:
 
 ##  Key Insights
 
-Key business insights will be documented based on the actual results obtained from SQL queries and Power BI analysis.
+Based on the analysis of 1,000 restaurant orders, the following insights were identified:
+
+Total Revenue: The business generated approximately ₹311K in total revenue.
+
+Customer Base: A total of 326 unique customers placed orders.
+
+Average Order Value: The average order value is ₹310.67.
+
+Top Performing City: Pune generated the highest revenue (₹109K), followed by Nagpur (₹73K) and Mumbai (₹72K).
+
+Top Cuisine: Italian cuisine contributed the highest revenue share at 25.52%.
+
+Payment Preferences: UPI was the most frequently used payment method, accounting for 46.3% of payments.
+
+Top Restaurant: Sushi Central generated the highest revenue among the top five restaurants, with approximately ₹47K.
+
+Monthly Trend: June recorded the highest revenue in the monthly trend shown on the dashboard.
 
 ##  Business Recommendations
 
-Recommendations will be developed based on the findings to help restaurant management understand sales performance, customer preferences and potential business improvement areas.
+Based on the findings, the following actions could help improve business performance:
 
+Focus on High-Revenue Cities: Strengthen marketing and promotional activities in Pune, Nagpur, and Mumbai to maintain and improve sales.
+
+Promote Popular Cuisines: Increase the visibility of Italian cuisine and other high-performing cuisines through targeted offers and promotions.
+
+Improve UPI Payment Experience: Since UPI is the most preferred payment method, ensure a smooth and reliable UPI payment experience.
+
+Study Top-Performing Restaurants: Analyse the strategies, menu offerings, and customer preferences of high-revenue restaurants to identify practices that other restaurants can adopt.
+
+Improve Low-Performing Areas: Investigate cities and cuisines generating comparatively lower revenue and identify opportunities to improve their performance.
+
+Monitor Monthly Revenue: Track monthly sales trends to understand seasonal patterns and plan promotions during lower-revenue periods.
 ##  Conclusion
 
 This project demonstrates an end-to-end data analytics workflow, from data cleaning and SQL-based analysis to interactive dashboard development.
