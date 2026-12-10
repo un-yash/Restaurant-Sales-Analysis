@@ -30,4 +30,4 @@ Purpose: To understand customer food preferences and identify the most popular c
 
 ### SQL Analysis
 
-[View Basic Analysis SQL](./SQL/BASIC%20ANALYSIS.sql)
+[View Basic Analysis SQL](https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/SQL/BASIC%20ANALYSIS.sql)
