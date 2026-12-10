@@ -57,3 +57,33 @@ Purpose: To measure the average amount spent by each customer and understand ove
 ### SQL Analysis
 
 [View Customer Analysis SQL](https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/SQL/CUSTOMER%20ANALYSIS.sql)
+
+## 3. Product & Payment Analysis
+
+### Business Objective
+To analyse product demand, customer payment preferences, order status distribution, and restaurant discount strategies to understand purchasing patterns and sales operations.
+
+### Business Problem
+Restaurant management wants to identify popular food items, understand customer payment preferences, monitor order status distribution, and evaluate how discounts vary across different restaurants.
+
+### Business Questions
+
+**Q1. What are the Top 10 Most Ordered Food Items?**
+
+Purpose: To identify the most popular food items based on total quantity ordered and understand customer food preferences.
+
+**Q2. Which Payment Method is Most Frequently Used by Customers?**
+
+Purpose: To analyse customer payment preferences and identify the most commonly used payment methods.
+
+**Q3. What is the Distribution of Orders by Order Status?**
+
+Purpose: To understand the distribution of different order statuses and monitor overall order processing patterns.
+
+**Q4. Which Restaurants Offer the Highest Average Discounts?**
+
+Purpose: To compare average discount percentages across restaurants and understand their discount strategies.
+
+### SQL Analysis
+
+[View Product & Payment Analysis SQL](https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/SQL/Product_Payment_Analysis.sql)
