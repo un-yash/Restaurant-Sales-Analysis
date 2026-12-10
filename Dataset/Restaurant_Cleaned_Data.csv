@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Order_Time,Customer_ID,Restaurant_Name,City,Cuisine_Type,Item_Name,Quantity,Unit_Price_INR,Discount_Percent,Discount_Amount_INR,Total_Amount_INR,Payment_Method,Order_Status
+ORD00001,06-05-2025,13:15:00,CUST0280,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,15%,₹ 51,₹ 289,UPI,Completed
+ORD00002,22-04-2025,13:00:00,CUST0333,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,15%,₹ 44,₹ 247,Credit Card,Completed
+ORD00003,23-05-2025,22:00:00,CUST0217,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00004,22-06-2025,11:00:00,CUST0177,Pasta Corner,Nagpur,Italian,White Sauce Pasta,4,₹ 230,0%,₹ 0,₹ 920,Cash,Completed
+ORD00005,13-07-2025,11:30:00,CUST0186,Spice Route,Pune,Indian,Butter Naan,2,₹ 45,10%,₹ 9,₹ 81,Cash,Completed
+ORD00006,29-05-2025,11:15:00,CUST0143,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,5%,₹ 17,₹ 323,UPI,Completed
+ORD00007,18-04-2025,20:30:00,CUST0332,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,15%,₹ 15,₹ 85,UPI,Completed
+ORD00008,14-07-2025,14:15:00,CUST0118,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Credit Card,Completed
+ORD00009,19-04-2025,19:30:00,CUST0203,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,5%,₹ 8,₹ 152,Debit Card,Completed
+ORD00010,07-05-2025,21:30:00,CUST0299,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,5%,₹ 8,₹ 143,UPI,Completed
+ORD00011,16-02-2025,22:00:00,CUST0322,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,0%,₹ 0,₹ 360,UPI,Completed
+ORD00012,02-11-2025,17:30:00,CUST0349,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 0,Credit Card,Cancelled
+ORD00013,24-06-2025,11:30:00,CUST0002,Pizza Point,Pune,Italian,Garlic Bread,2,₹ 120,5%,₹ 12,₹ 228,Debit Card,Completed
+ORD00014,17-09-2025,11:30:00,CUST0312,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,10%,₹ 52,₹ 468,UPI,Completed
+ORD00015,29-09-2025,10:30:00,CUST0186,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,0%,₹ 0,₹ 200,Debit Card,Completed
+ORD00016,18-10-2025,11:00:00,CUST0273,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Credit Card,Completed
+ORD00017,26-03-2025,14:45:00,CUST0103,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,4,₹ 320,10%,₹ 128,₹ 0,Credit Card,Cancelled
+ORD00018,22-09-2025,17:00:00,CUST0174,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00019,04-01-2025,11:00:00,CUST0170,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,UPI,Completed
+ORD00020,20-04-2025,18:15:00,CUST0296,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,10%,₹ 32,₹ 288,UPI,Completed
+ORD00021,19-02-2025,20:45:00,CUST0240,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,5%,₹ 7,₹ 133,Debit Card,Completed
+ORD00022,23-06-2025,22:00:00,CUST0275,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00023,08-05-2025,11:45:00,CUST0051,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,10%,₹ 24,₹ 216,UPI,Completed
+ORD00024,02-05-2025,12:45:00,CUST0206,Pizza Point,Pune,Italian,Margherita Pizza,4,₹ 250,0%,₹ 0,"₹ 1,000",Debit Card,Completed
+ORD00025,19-07-2025,14:45:00,CUST0285,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,15%,₹ 48,₹ 272,Credit Card,Completed
+ORD00026,22-04-2025,10:00:00,CUST0026,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,0%,₹ 0,₹ 150,Cash,Completed
+ORD00027,18-09-2025,11:15:00,CUST0346,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Debit Card,Completed
+ORD00028,19-10-2025,13:00:00,CUST0337,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,4,₹ 290,5%,₹ 58,"₹ 1,102",Cash,Completed
+ORD00029,15-04-2025,20:30:00,CUST0068,Pizza Point,Pune,Italian,Garlic Bread,4,₹ 120,5%,₹ 24,₹ 456,Credit Card,Completed
+ORD00030,07-02-2025,10:45:00,CUST0052,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,10%,₹ 31,₹ 279,UPI,Completed
+ORD00031,28-06-2025,11:15:00,CUST0225,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00032,01-12-2025,18:00:00,CUST0154,Sushi Central,Pune,Japanese,Tempura Veggies,5,₹ 260,10%,₹ 130,"₹ 1,170",Debit Card,Completed
+ORD00033,24-02-2025,21:15:00,CUST0108,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,Credit Card,Completed
+ORD00034,09-05-2025,10:00:00,CUST0023,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00035,15-08-2025,18:45:00,CUST0039,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Debit Card,Completed
+ORD00036,26-10-2025,18:15:00,CUST0158,Pasta Corner,Nagpur,Italian,Margherita Pizza,3,₹ 250,0%,₹ 0,₹ 750,UPI,Completed
+ORD00037,08-05-2025,20:00:00,CUST0209,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,10%,₹ 16,₹ 144,Debit Card,Completed
+ORD00038,01-04-2025,16:00:00,CUST0211,Pasta Corner,Nagpur,Italian,White Sauce Pasta,3,₹ 230,0%,₹ 0,₹ 690,Credit Card,Completed
+ORD00039,26-12-2025,11:45:00,CUST0114,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,UPI,Completed
+ORD00040,27-04-2025,13:00:00,CUST0169,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,5%,₹ 11,₹ 209,UPI,Completed
+ORD00041,18-09-2025,16:30:00,CUST0134,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00042,11-08-2025,15:30:00,CUST0060,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,10%,₹ 28,₹ 252,UPI,Completed
+ORD00043,29-12-2025,16:00:00,CUST0344,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,UPI,Completed
+ORD00044,19-06-2025,19:30:00,CUST0154,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,4,₹ 290,0%,₹ 0,"₹ 1,160",Cash,Completed
+ORD00045,01-06-2025,18:15:00,CUST0195,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,15%,₹ 23,₹ 128,Credit Card,Completed
+ORD00046,01-01-2025,14:30:00,CUST0311,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,10%,₹ 12,₹ 108,Cash,Completed
+ORD00047,20-04-2025,18:45:00,CUST0087,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,15%,₹ 21,₹ 119,Cash,Completed
+ORD00048,14-11-2025,15:00:00,CUST0345,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,0%,₹ 0,₹ 520,UPI,Completed
+ORD00049,06-05-2025,17:00:00,CUST0295,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,15%,₹ 27,₹ 153,UPI,Completed
+ORD00050,17-03-2025,20:00:00,CUST0218,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,UPI,Completed
+ORD00051,08-05-2025,11:45:00,CUST0342,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,5%,₹ 16,₹ 304,Cash,Completed
+ORD00052,15-08-2025,19:45:00,CUST0229,Pizza Point,Pune,Italian,Garlic Bread,4,₹ 120,10%,₹ 48,₹ 432,Debit Card,Completed
+ORD00053,07-05-2025,20:30:00,CUST0249,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,10%,₹ 14,₹ 126,Cash,Completed
+ORD00054,27-05-2025,13:30:00,CUST0042,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,10%,₹ 31,₹ 279,UPI,Completed
+ORD00055,28-12-2025,13:00:00,CUST0278,Curry House,Wardha,Indian,Butter Naan,2,₹ 45,0%,₹ 0,₹ 90,UPI,Completed
+ORD00056,19-07-2025,22:00:00,CUST0195,Spice Route,Pune,Indian,Veg Thali,3,₹ 180,10%,₹ 54,₹ 486,UPI,Completed
+ORD00057,03-08-2025,18:15:00,CUST0224,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,0%,₹ 0,₹ 280,Cash,Completed
+ORD00058,27-07-2025,21:15:00,CUST0319,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,0%,₹ 0,₹ 300,Cash,Completed
+ORD00059,08-08-2025,12:45:00,CUST0195,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 290,UPI,Completed
+ORD00060,14-07-2025,14:45:00,CUST0241,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,0%,₹ 0,₹ 220,UPI,Completed
+ORD00061,29-06-2025,13:00:00,CUST0021,Pizza Point,Pune,Italian,Margherita Pizza,5,₹ 250,15%,₹ 188,"₹ 1,063",Credit Card,Completed
+ORD00062,15-11-2025,12:15:00,CUST0059,Curry House,Wardha,Indian,Veg Thali,3,₹ 180,15%,₹ 81,₹ 459,Cash,Completed
+ORD00063,08-07-2025,12:00:00,CUST0160,Curry House,Wardha,Indian,Butter Naan,2,₹ 45,0%,₹ 0,₹ 90,UPI,Completed
+ORD00064,12-07-2025,16:15:00,CUST0322,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,15%,₹ 48,₹ 272,UPI,Completed
+ORD00065,03-03-2025,22:00:00,CUST0339,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,5%,₹ 26,₹ 494,UPI,Completed
+ORD00066,04-08-2025,17:00:00,CUST0326,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Debit Card,Completed
+ORD00067,25-09-2025,20:30:00,CUST0248,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,10%,₹ 15,₹ 135,UPI,Completed
+ORD00068,06-05-2025,11:30:00,CUST0238,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Cash,Completed
+ORD00069,16-06-2025,12:45:00,CUST0175,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00070,22-09-2025,13:00:00,CUST0251,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,5%,₹ 16,₹ 304,Cash,Completed
+ORD00071,09-09-2025,17:00:00,CUST0208,Curry House,Wardha,Indian,Butter Naan,2,₹ 45,0%,₹ 0,₹ 90,Credit Card,Completed
+ORD00072,31-08-2025,18:30:00,CUST0282,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 442,UPI,Completed
+ORD00073,29-04-2025,11:15:00,CUST0275,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,15%,₹ 33,₹ 187,Debit Card,Completed
+ORD00074,05-09-2025,14:30:00,CUST0152,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 0,UPI,Returned
+ORD00075,01-10-2025,12:30:00,CUST0284,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,UPI,Completed
+ORD00076,07-01-2025,19:30:00,CUST0175,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,5%,₹ 16,₹ 304,UPI,Completed
+ORD00077,02-09-2025,11:00:00,CUST0296,Spice Route,Pune,Indian,Dal Tadka,4,₹ 160,0%,₹ 0,₹ 640,Cash,Completed
+ORD00078,16-10-2025,14:00:00,CUST0286,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 0,Credit Card,Returned
+ORD00079,14-07-2025,17:45:00,CUST0220,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,10%,₹ 38,₹ 342,UPI,Completed
+ORD00080,20-02-2025,22:15:00,CUST0339,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,UPI,Completed
+ORD00081,22-03-2025,10:45:00,CUST0241,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,10%,₹ 36,₹ 324,UPI,Completed
+ORD00082,26-12-2025,17:00:00,CUST0321,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,0%,₹ 0,₹ 320,Cash,Completed
+ORD00083,26-04-2025,20:15:00,CUST0037,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00084,19-10-2025,14:45:00,CUST0156,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 442,Credit Card,Completed
+ORD00085,13-08-2025,11:00:00,CUST0166,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 442,Cash,Completed
+ORD00086,12-12-2025,19:00:00,CUST0138,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,15%,₹ 36,₹ 0,Cash,Returned
+ORD00087,15-08-2025,14:15:00,CUST0326,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,2,₹ 320,5%,₹ 32,₹ 0,Credit Card,Returned
+ORD00088,20-06-2025,15:00:00,CUST0211,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,Credit Card,Completed
+ORD00089,09-10-2025,10:45:00,CUST0166,Sushi Central,Pune,Japanese,Tempura Veggies,4,₹ 260,0%,₹ 0,"₹ 1,040",UPI,Completed
+ORD00090,05-10-2025,17:45:00,CUST0186,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,10%,₹ 58,₹ 522,Cash,Completed
+ORD00091,15-04-2025,14:15:00,CUST0249,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,5%,₹ 14,₹ 0,UPI,Cancelled
+ORD00092,09-06-2025,18:00:00,CUST0116,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 380,Debit Card,Completed
+ORD00093,28-11-2025,12:45:00,CUST0261,Wok & Roll,Mumbai,Chinese,Spring Rolls,4,₹ 130,0%,₹ 0,₹ 0,Credit Card,Cancelled
+ORD00094,05-05-2025,17:15:00,CUST0261,Tandoori Tales,Mumbai,North Indian,Butter Chicken,5,₹ 330,10%,₹ 165,"₹ 1,485",Credit Card,Completed
+ORD00095,01-08-2025,15:30:00,CUST0153,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Credit Card,Completed
+ORD00096,17-08-2025,18:45:00,CUST0279,Dragon Express,Wardha,Chinese,Spring Rolls,3,₹ 130,10%,₹ 39,₹ 351,UPI,Completed
+ORD00097,03-05-2025,19:45:00,CUST0023,The Burger Hub,Nashik,Fast Food,French Fries,5,₹ 100,5%,₹ 25,₹ 475,UPI,Completed
+ORD00098,06-12-2025,22:15:00,CUST0065,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Cash,Completed
+ORD00099,14-08-2025,11:45:00,CUST0210,Dragon Express,Wardha,Chinese,Fried Rice,3,₹ 160,0%,₹ 0,₹ 480,Debit Card,Completed
+ORD00100,16-05-2025,15:45:00,CUST0346,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Credit Card,Completed
+ORD00101,07-09-2025,18:00:00,CUST0324,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,0%,₹ 0,₹ 300,Credit Card,Completed
+ORD00102,11-08-2025,11:00:00,CUST0154,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,15%,₹ 84,₹ 476,Debit Card,Completed
+ORD00103,31-05-2025,15:30:00,CUST0272,Spice Route,Pune,Indian,Dal Tadka,3,₹ 160,0%,₹ 0,₹ 480,UPI,Completed
+ORD00104,09-11-2025,16:15:00,CUST0074,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,UPI,Completed
+ORD00105,05-01-2025,22:45:00,CUST0280,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,15%,₹ 47,₹ 264,UPI,Completed
+ORD00106,03-06-2025,20:45:00,CUST0155,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,5,₹ 220,5%,₹ 55,"₹ 1,045",UPI,Completed
+ORD00107,15-07-2025,19:30:00,CUST0152,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,15%,₹ 50,₹ 281,UPI,Completed
+ORD00108,18-12-2025,22:00:00,CUST0255,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,15%,₹ 23,₹ 0,Credit Card,Cancelled
+ORD00109,30-06-2025,13:15:00,CUST0338,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,15%,₹ 84,₹ 476,Credit Card,Completed
+ORD00110,27-11-2025,10:30:00,CUST0297,Pasta Corner,Nagpur,Italian,Margherita Pizza,3,₹ 250,0%,₹ 0,₹ 750,UPI,Completed
+ORD00111,17-06-2025,21:45:00,CUST0277,Pasta Corner,Nagpur,Italian,Margherita Pizza,3,₹ 250,0%,₹ 0,₹ 750,Debit Card,Completed
+ORD00112,12-05-2025,17:30:00,CUST0059,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,3,₹ 140,0%,₹ 0,₹ 420,UPI,Completed
+ORD00113,26-04-2025,20:45:00,CUST0188,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,10%,₹ 38,₹ 0,UPI,Cancelled
+ORD00114,05-03-2025,17:30:00,CUST0135,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,15%,₹ 44,₹ 247,Cash,Completed
+ORD00115,30-08-2025,10:30:00,CUST0332,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00116,01-03-2025,12:00:00,CUST0253,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00117,09-07-2025,20:45:00,CUST0080,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,15%,₹ 27,₹ 153,Debit Card,Completed
+ORD00118,24-05-2025,10:30:00,CUST0121,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,5%,₹ 13,₹ 247,Credit Card,Completed
+ORD00119,27-11-2025,15:00:00,CUST0063,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Debit Card,Completed
+ORD00120,25-11-2025,20:00:00,CUST0125,Green Bowl,Nagpur,Healthy,Quinoa Bowl,2,₹ 260,0%,₹ 0,₹ 520,Debit Card,Completed
+ORD00121,11-10-2025,13:15:00,CUST0169,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 190,Credit Card,Completed
+ORD00122,16-03-2025,12:30:00,CUST0339,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,Debit Card,Completed
+ORD00123,02-05-2025,19:30:00,CUST0027,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,UPI,Completed
+ORD00124,01-09-2025,17:30:00,CUST0232,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,0%,₹ 0,₹ 580,Cash,Completed
+ORD00125,04-12-2025,18:30:00,CUST0032,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,Debit Card,Completed
+ORD00126,09-09-2025,21:45:00,CUST0165,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,0%,₹ 0,₹ 660,Cash,Completed
+ORD00127,21-11-2025,19:30:00,CUST0272,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,UPI,Completed
+ORD00128,26-12-2025,11:15:00,CUST0212,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,UPI,Completed
+ORD00129,18-02-2025,15:45:00,CUST0192,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Debit Card,Completed
+ORD00130,13-02-2025,11:45:00,CUST0191,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,15%,₹ 39,₹ 221,Credit Card,Completed
+ORD00131,15-10-2025,18:30:00,CUST0182,Pizza Point,Pune,Italian,Margherita Pizza,2,₹ 250,5%,₹ 25,₹ 475,Debit Card,Completed
+ORD00132,04-11-2025,14:30:00,CUST0109,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,4,₹ 290,10%,₹ 116,"₹ 1,044",UPI,Completed
+ORD00133,29-06-2025,18:30:00,CUST0294,Green Bowl,Nagpur,Healthy,Sprout Salad,3,₹ 150,0%,₹ 0,₹ 450,UPI,Completed
+ORD00134,03-12-2025,21:30:00,CUST0159,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,0%,₹ 0,₹ 580,Debit Card,Completed
+ORD00135,15-03-2025,19:45:00,CUST0325,The Burger Hub,Nashik,Fast Food,Veg Burger,1,₹ 130,15%,₹ 20,₹ 111,Debit Card,Completed
+ORD00136,21-08-2025,15:15:00,CUST0167,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,15%,₹ 29,₹ 162,Credit Card,Completed
+ORD00137,21-03-2025,12:00:00,CUST0227,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,3,₹ 170,0%,₹ 0,₹ 510,Credit Card,Completed
+ORD00138,21-04-2025,22:00:00,CUST0146,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Credit Card,Completed
+ORD00139,07-06-2025,10:15:00,CUST0029,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00140,11-05-2025,14:30:00,CUST0221,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,5%,₹ 28,₹ 532,UPI,Completed
+ORD00141,09-12-2025,22:30:00,CUST0022,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,2,₹ 240,15%,₹ 72,₹ 408,UPI,Completed
+ORD00142,22-10-2025,16:45:00,CUST0149,Green Bowl,Nagpur,Healthy,Quinoa Bowl,3,₹ 260,5%,₹ 39,₹ 741,UPI,Completed
+ORD00143,13-11-2025,17:30:00,CUST0125,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00144,08-06-2025,21:30:00,CUST0040,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 290,Cash,Completed
+ORD00145,28-06-2025,15:15:00,CUST0132,Wok & Roll,Mumbai,Chinese,Manchurian,3,₹ 190,0%,₹ 0,₹ 570,UPI,Completed
+ORD00146,02-12-2025,11:15:00,CUST0253,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,15%,₹ 57,₹ 0,UPI,Cancelled
+ORD00147,17-10-2025,20:30:00,CUST0162,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,15%,₹ 39,₹ 221,UPI,Completed
+ORD00148,05-06-2025,22:30:00,CUST0260,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,UPI,Completed
+ORD00149,08-07-2025,14:00:00,CUST0315,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Cash,Completed
+ORD00150,22-01-2025,17:15:00,CUST0257,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,5%,₹ 33,₹ 627,UPI,Completed
+ORD00151,25-06-2025,21:00:00,CUST0021,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00152,09-11-2025,12:30:00,CUST0199,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,0%,₹ 0,₹ 280,UPI,Completed
+ORD00153,28-11-2025,15:00:00,CUST0348,The Burger Hub,Nashik,Fast Food,Veg Burger,3,₹ 130,10%,₹ 39,₹ 351,UPI,Completed
+ORD00154,05-11-2025,12:30:00,CUST0073,Sushi Central,Pune,Japanese,Tempura Veggies,3,₹ 260,15%,₹ 117,₹ 663,Debit Card,Completed
+ORD00155,20-07-2025,12:00:00,CUST0330,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,5%,₹ 26,₹ 494,Credit Card,Completed
+ORD00156,05-08-2025,18:30:00,CUST0093,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,0%,₹ 0,₹ 500,Debit Card,Completed
+ORD00157,12-03-2025,12:00:00,CUST0260,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00158,13-11-2025,12:45:00,CUST0320,Pizza Point,Pune,Italian,Margherita Pizza,2,₹ 250,0%,₹ 0,₹ 500,Credit Card,Completed
+ORD00159,06-07-2025,20:15:00,CUST0146,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,10%,₹ 32,₹ 0,Credit Card,Cancelled
+ORD00160,08-06-2025,22:45:00,CUST0189,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,0%,₹ 0,₹ 300,Credit Card,Completed
+ORD00161,25-05-2025,22:45:00,CUST0083,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 124,Credit Card,Completed
+ORD00162,27-01-2025,20:45:00,CUST0053,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,10%,₹ 57,₹ 513,Credit Card,Completed
+ORD00163,24-03-2025,14:45:00,CUST0224,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,UPI,Completed
+ORD00164,14-01-2025,16:00:00,CUST0121,Curry House,Wardha,Indian,Butter Naan,3,₹ 45,0%,₹ 0,₹ 135,UPI,Completed
+ORD00165,13-06-2025,11:30:00,CUST0020,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00166,29-08-2025,17:00:00,CUST0132,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,0%,₹ 0,₹ 300,UPI,Completed
+ORD00167,28-05-2025,13:30:00,CUST0215,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,Cash,Completed
+ORD00168,13-09-2025,19:00:00,CUST0124,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,10%,₹ 13,₹ 117,Credit Card,Completed
+ORD00169,30-06-2025,13:45:00,CUST0044,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,15%,₹ 47,₹ 264,Cash,Completed
+ORD00170,06-10-2025,18:00:00,CUST0023,The Burger Hub,Nashik,Fast Food,Veg Burger,4,₹ 130,5%,₹ 26,₹ 494,Cash,Completed
+ORD00171,02-07-2025,22:00:00,CUST0337,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,15%,₹ 42,₹ 238,Cash,Completed
+ORD00172,30-06-2025,18:30:00,CUST0238,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00173,02-02-2025,21:45:00,CUST0023,Green Bowl,Nagpur,Healthy,Sprout Salad,3,₹ 150,0%,₹ 0,₹ 450,Credit Card,Completed
+ORD00174,21-09-2025,16:45:00,CUST0098,Spice Route,Pune,Indian,Dal Tadka,4,₹ 160,15%,₹ 96,₹ 544,UPI,Completed
+ORD00175,08-07-2025,16:45:00,CUST0174,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Debit Card,Completed
+ORD00176,23-09-2025,14:00:00,CUST0221,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Cash,Completed
+ORD00177,10-02-2025,15:30:00,CUST0219,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,10%,₹ 12,₹ 108,UPI,Completed
+ORD00178,30-06-2025,19:45:00,CUST0039,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,0%,₹ 0,₹ 220,Credit Card,Completed
+ORD00179,14-12-2025,12:00:00,CUST0348,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,10%,₹ 30,₹ 270,Credit Card,Completed
+ORD00180,27-11-2025,15:30:00,CUST0017,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,10%,₹ 18,₹ 162,Cash,Completed
+ORD00181,09-02-2025,19:15:00,CUST0161,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,5%,₹ 11,₹ 209,Cash,Completed
+ORD00182,06-04-2025,17:45:00,CUST0135,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 0,Credit Card,Cancelled
+ORD00183,27-05-2025,21:45:00,CUST0038,Green Bowl,Nagpur,Healthy,Sprout Salad,5,₹ 150,0%,₹ 0,₹ 750,UPI,Completed
+ORD00184,13-06-2025,20:30:00,CUST0278,Green Bowl,Nagpur,Healthy,Quinoa Bowl,3,₹ 260,10%,₹ 78,₹ 702,UPI,Completed
+ORD00185,25-12-2025,20:15:00,CUST0115,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,10%,₹ 56,₹ 504,UPI,Completed
+ORD00186,10-09-2025,10:30:00,CUST0240,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,Credit Card,Completed
+ORD00187,14-02-2025,11:30:00,CUST0246,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,15%,₹ 69,₹ 391,Cash,Completed
+ORD00188,12-06-2025,20:00:00,CUST0265,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,15%,₹ 44,₹ 247,UPI,Completed
+ORD00189,08-03-2025,16:00:00,CUST0079,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,10%,₹ 46,₹ 414,UPI,Completed
+ORD00190,26-04-2025,15:30:00,CUST0101,Pasta Corner,Nagpur,Italian,Garlic Bread,4,₹ 120,0%,₹ 0,₹ 480,Cash,Completed
+ORD00191,05-06-2025,19:00:00,CUST0304,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Debit Card,Completed
+ORD00192,06-11-2025,15:00:00,CUST0042,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,UPI,Completed
+ORD00193,20-10-2025,16:00:00,CUST0280,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,15%,₹ 48,₹ 272,UPI,Completed
+ORD00194,17-12-2025,16:30:00,CUST0031,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,15%,₹ 47,₹ 264,UPI,Completed
+ORD00195,24-06-2025,19:15:00,CUST0164,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,15%,₹ 50,₹ 281,Credit Card,Completed
+ORD00196,09-07-2025,18:00:00,CUST0063,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,5%,₹ 8,₹ 152,UPI,Completed
+ORD00197,29-05-2025,16:45:00,CUST0168,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,Debit Card,Completed
+ORD00198,13-09-2025,18:45:00,CUST0255,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,0%,₹ 0,₹ 200,UPI,Completed
+ORD00199,21-04-2025,19:30:00,CUST0254,Tandoori Tales,Mumbai,North Indian,Butter Chicken,4,₹ 330,0%,₹ 0,"₹ 1,320",Cash,Completed
+ORD00200,25-02-2025,16:15:00,CUST0188,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,15%,₹ 66,₹ 374,Credit Card,Completed
+ORD00201,19-10-2025,18:15:00,CUST0038,The Burger Hub,Nashik,Fast Food,Veg Burger,1,₹ 130,0%,₹ 0,₹ 130,UPI,Completed
+ORD00202,16-11-2025,20:00:00,CUST0202,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,3,₹ 220,0%,₹ 0,₹ 660,UPI,Completed
+ORD00203,12-04-2025,19:45:00,CUST0020,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,0%,₹ 0,₹ 280,UPI,Completed
+ORD00204,18-03-2025,19:15:00,CUST0164,The Burger Hub,Nashik,Fast Food,Wrap,2,₹ 160,10%,₹ 32,₹ 288,UPI,Completed
+ORD00205,17-09-2025,18:45:00,CUST0244,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Credit Card,Completed
+ORD00206,02-08-2025,19:30:00,CUST0323,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,15%,₹ 42,₹ 238,UPI,Completed
+ORD00207,24-10-2025,19:15:00,CUST0246,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,4,₹ 220,10%,₹ 88,₹ 792,UPI,Completed
+ORD00208,15-12-2025,13:00:00,CUST0057,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,UPI,Completed
+ORD00209,31-07-2025,21:15:00,CUST0242,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,Debit Card,Completed
+ORD00210,15-10-2025,15:45:00,CUST0089,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,0%,₹ 0,₹ 360,UPI,Completed
+ORD00211,13-12-2025,22:30:00,CUST0127,Pizza Point,Pune,Italian,Garlic Bread,2,₹ 120,0%,₹ 0,₹ 240,UPI,Completed
+ORD00212,02-06-2025,22:30:00,CUST0251,Sushi Central,Pune,Japanese,Veg Sushi Roll,4,₹ 280,15%,₹ 168,₹ 952,UPI,Completed
+ORD00213,21-10-2025,20:45:00,CUST0177,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,5%,₹ 7,₹ 133,Debit Card,Completed
+ORD00214,10-02-2025,15:45:00,CUST0246,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,15%,₹ 18,₹ 102,UPI,Completed
+ORD00215,23-12-2025,14:15:00,CUST0301,Pizza Point,Pune,Italian,Garlic Bread,4,₹ 120,15%,₹ 72,₹ 408,UPI,Completed
+ORD00216,27-01-2025,11:45:00,CUST0052,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,5%,₹ 18,₹ 342,Credit Card,Completed
+ORD00217,22-03-2025,16:45:00,CUST0148,Pasta Corner,Nagpur,Italian,Margherita Pizza,4,₹ 250,0%,₹ 0,"₹ 1,000",UPI,Completed
+ORD00218,29-04-2025,18:00:00,CUST0214,Spice Route,Pune,Indian,Paneer Butter Masala,2,₹ 240,0%,₹ 0,₹ 0,Debit Card,Cancelled
+ORD00219,23-07-2025,22:45:00,CUST0149,Pasta Corner,Nagpur,Italian,Margherita Pizza,5,₹ 250,15%,₹ 188,"₹ 1,063",Debit Card,Completed
+ORD00220,24-02-2025,15:30:00,CUST0279,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,15%,₹ 48,₹ 272,Cash,Completed
+ORD00221,27-02-2025,15:15:00,CUST0132,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,15%,₹ 48,₹ 272,Credit Card,Completed
+ORD00222,18-10-2025,20:15:00,CUST0208,Spice Route,Pune,Indian,Dal Tadka,3,₹ 160,15%,₹ 72,₹ 408,Credit Card,Completed
+ORD00223,09-12-2025,11:15:00,CUST0166,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,5%,₹ 6,₹ 0,Debit Card,Returned
+ORD00224,17-08-2025,22:30:00,CUST0299,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 0,Credit Card,Cancelled
+ORD00225,21-12-2025,13:00:00,CUST0158,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,5%,₹ 16,₹ 304,UPI,Completed
+ORD00226,24-11-2025,14:30:00,CUST0069,Pizza Point,Pune,Italian,Garlic Bread,2,₹ 120,0%,₹ 0,₹ 240,UPI,Completed
+ORD00227,09-10-2025,17:15:00,CUST0306,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,15%,₹ 33,₹ 187,Debit Card,Completed
+ORD00228,05-07-2025,11:00:00,CUST0259,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00229,24-09-2025,17:00:00,CUST0299,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,15%,₹ 35,₹ 196,Cash,Completed
+ORD00230,21-08-2025,12:45:00,CUST0287,Pizza Point,Pune,Italian,Farmhouse Pizza,3,₹ 320,0%,₹ 0,₹ 960,UPI,Completed
+ORD00231,11-05-2025,10:15:00,CUST0217,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,0%,₹ 0,₹ 260,UPI,Completed
+ORD00232,05-02-2025,17:00:00,CUST0070,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,4,₹ 170,0%,₹ 0,₹ 680,Credit Card,Completed
+ORD00233,15-07-2025,17:45:00,CUST0339,Tandoori Tales,Mumbai,North Indian,Jeera Rice,5,₹ 150,15%,₹ 113,₹ 638,Debit Card,Completed
+ORD00234,03-10-2025,16:15:00,CUST0002,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Credit Card,Completed
+ORD00235,06-10-2025,16:45:00,CUST0236,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,0%,₹ 0,₹ 620,UPI,Completed
+ORD00236,27-02-2025,10:45:00,CUST0124,Sushi Central,Pune,Japanese,Veg Sushi Roll,4,₹ 280,0%,₹ 0,"₹ 1,120",UPI,Completed
+ORD00237,11-12-2025,21:00:00,CUST0206,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,UPI,Completed
+ORD00238,29-01-2025,12:30:00,CUST0295,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,15%,₹ 69,₹ 391,UPI,Completed
+ORD00239,15-03-2025,20:15:00,CUST0032,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Cash,Completed
+ORD00240,07-08-2025,18:45:00,CUST0330,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 380,Credit Card,Completed
+ORD00241,29-07-2025,12:30:00,CUST0243,Pizza Point,Pune,Italian,Garlic Bread,2,₹ 120,10%,₹ 24,₹ 216,UPI,Completed
+ORD00242,15-03-2025,22:45:00,CUST0212,Curry House,Wardha,Indian,Dal Tadka,3,₹ 160,10%,₹ 48,₹ 0,Debit Card,Cancelled
+ORD00243,11-05-2025,13:30:00,CUST0190,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 219,UPI,Completed
+ORD00244,11-12-2025,19:00:00,CUST0301,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,Credit Card,Completed
+ORD00245,20-06-2025,14:00:00,CUST0061,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Credit Card,Completed
+ORD00246,27-12-2025,13:45:00,CUST0165,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,10%,₹ 30,₹ 0,Credit Card,Cancelled
+ORD00247,03-07-2025,14:30:00,CUST0239,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,5%,₹ 33,₹ 627,UPI,Completed
+ORD00248,09-07-2025,15:45:00,CUST0075,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,4,₹ 220,0%,₹ 0,₹ 880,UPI,Completed
+ORD00249,11-04-2025,15:15:00,CUST0256,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,Cash,Completed
+ORD00250,08-09-2025,21:45:00,CUST0181,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,15%,₹ 42,₹ 238,UPI,Completed
+ORD00251,05-10-2025,20:00:00,CUST0343,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,UPI,Completed
+ORD00252,19-11-2025,13:00:00,CUST0112,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,Cash,Completed
+ORD00253,08-12-2025,19:45:00,CUST0004,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,0%,₹ 0,₹ 260,Cash,Completed
+ORD00254,21-05-2025,18:30:00,CUST0346,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,15%,₹ 44,₹ 247,UPI,Completed
+ORD00255,26-09-2025,12:15:00,CUST0130,Pasta Corner,Nagpur,Italian,Margherita Pizza,4,₹ 250,10%,₹ 100,₹ 900,Credit Card,Completed
+ORD00256,27-07-2025,17:15:00,CUST0154,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,0%,₹ 0,₹ 0,Credit Card,Returned
+ORD00257,14-07-2025,16:45:00,CUST0088,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,UPI,Completed
+ORD00258,18-02-2025,18:00:00,CUST0291,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,15%,₹ 45,₹ 255,UPI,Completed
+ORD00259,24-05-2025,18:00:00,CUST0009,Spice Route,Pune,Indian,Paneer Butter Masala,2,₹ 240,0%,₹ 0,₹ 480,Debit Card,Completed
+ORD00260,31-12-2025,16:00:00,CUST0124,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,10%,₹ 38,₹ 342,Cash,Completed
+ORD00261,13-03-2025,22:00:00,CUST0028,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00262,11-11-2025,19:45:00,CUST0016,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00263,11-10-2025,16:45:00,CUST0339,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,10%,₹ 14,₹ 126,UPI,Completed
+ORD00264,07-02-2025,11:30:00,CUST0325,Dragon Express,Wardha,Chinese,Fried Rice,3,₹ 160,15%,₹ 72,₹ 408,UPI,Completed
+ORD00265,16-02-2025,10:30:00,CUST0053,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00266,12-10-2025,18:45:00,CUST0182,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,Cash,Completed
+ORD00267,07-01-2025,14:45:00,CUST0287,Dragon Express,Wardha,Chinese,Fried Rice,3,₹ 160,0%,₹ 0,₹ 480,Debit Card,Completed
+ORD00268,28-03-2025,12:30:00,CUST0075,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,5%,₹ 18,₹ 342,UPI,Completed
+ORD00269,05-09-2025,22:00:00,CUST0321,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,0%,₹ 0,₹ 150,Cash,Completed
+ORD00270,11-03-2025,14:00:00,CUST0318,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00271,30-11-2025,19:15:00,CUST0103,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,10%,₹ 16,₹ 144,UPI,Completed
+ORD00272,30-05-2025,21:45:00,CUST0167,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,4,₹ 320,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00273,16-10-2025,13:15:00,CUST0014,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,10%,₹ 15,₹ 135,Debit Card,Completed
+ORD00274,30-05-2025,21:00:00,CUST0345,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,5%,₹ 8,₹ 143,Cash,Completed
+ORD00275,20-03-2025,21:45:00,CUST0230,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Debit Card,Completed
+ORD00276,21-12-2025,16:00:00,CUST0275,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,0%,₹ 0,₹ 280,Cash,Completed
+ORD00277,03-12-2025,20:30:00,CUST0023,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,10%,₹ 34,₹ 306,Cash,Completed
+ORD00278,09-08-2025,11:00:00,CUST0262,Tandoori Tales,Mumbai,North Indian,Jeera Rice,4,₹ 150,0%,₹ 0,₹ 600,Credit Card,Completed
+ORD00279,20-07-2025,17:15:00,CUST0248,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,UPI,Completed
+ORD00280,14-03-2025,15:30:00,CUST0267,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 290,Cash,Completed
+ORD00281,23-12-2025,17:30:00,CUST0059,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,0%,₹ 0,₹ 260,UPI,Completed
+ORD00282,26-03-2025,21:15:00,CUST0082,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00283,27-07-2025,20:15:00,CUST0222,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,15%,₹ 50,₹ 281,UPI,Completed
+ORD00284,08-08-2025,16:00:00,CUST0143,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 190,Credit Card,Completed
+ORD00285,02-10-2025,12:30:00,CUST0059,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,3,₹ 170,5%,₹ 26,₹ 485,UPI,Completed
+ORD00286,09-11-2025,16:00:00,CUST0317,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,5%,₹ 22,₹ 418,UPI,Completed
+ORD00287,11-12-2025,12:30:00,CUST0060,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,0%,₹ 0,₹ 520,UPI,Completed
+ORD00288,12-03-2025,19:45:00,CUST0326,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,5%,₹ 16,₹ 304,Cash,Completed
+ORD00289,13-03-2025,12:30:00,CUST0028,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,10%,₹ 46,₹ 414,Debit Card,Completed
+ORD00290,16-07-2025,18:45:00,CUST0213,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,5%,₹ 2,₹ 43,Credit Card,Completed
+ORD00291,17-10-2025,10:15:00,CUST0116,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Cash,Completed
+ORD00292,11-09-2025,18:00:00,CUST0279,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,Credit Card,Completed
+ORD00293,14-08-2025,18:15:00,CUST0335,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,0%,₹ 0,₹ 0,Credit Card,Returned
+ORD00294,28-06-2025,11:45:00,CUST0122,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,UPI,Completed
+ORD00295,09-11-2025,20:45:00,CUST0106,Dragon Express,Wardha,Chinese,Fried Rice,3,₹ 160,0%,₹ 0,₹ 480,Credit Card,Completed
+ORD00296,02-11-2025,18:15:00,CUST0150,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,15%,₹ 48,₹ 272,UPI,Completed
+ORD00297,14-12-2025,11:15:00,CUST0031,Sushi Central,Pune,Japanese,Tempura Veggies,5,₹ 260,5%,₹ 65,₹ 0,Debit Card,Cancelled
+ORD00298,31-12-2025,15:15:00,CUST0202,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,15%,₹ 35,₹ 196,Cash,Completed
+ORD00299,12-07-2025,17:00:00,CUST0207,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Cash,Completed
+ORD00300,08-07-2025,17:45:00,CUST0048,Sushi Central,Pune,Japanese,Tempura Veggies,4,₹ 260,0%,₹ 0,"₹ 1,040",Credit Card,Completed
+ORD00301,01-10-2025,16:15:00,CUST0254,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,3,₹ 220,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00302,08-03-2025,19:45:00,CUST0025,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,15%,₹ 93,₹ 527,UPI,Completed
+ORD00303,22-03-2025,17:45:00,CUST0104,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,5%,₹ 13,₹ 247,Debit Card,Completed
+ORD00304,21-05-2025,11:30:00,CUST0341,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Debit Card,Completed
+ORD00305,06-06-2025,21:15:00,CUST0049,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,UPI,Completed
+ORD00306,26-04-2025,18:45:00,CUST0176,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,15%,₹ 39,₹ 221,Credit Card,Completed
+ORD00307,28-04-2025,16:00:00,CUST0053,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00308,10-03-2025,20:15:00,CUST0005,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,10%,₹ 28,₹ 252,Cash,Completed
+ORD00309,20-04-2025,20:15:00,CUST0227,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,10%,₹ 32,₹ 0,Credit Card,Cancelled
+ORD00310,05-03-2025,19:45:00,CUST0162,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,5%,₹ 9,₹ 162,Credit Card,Completed
+ORD00311,08-05-2025,18:30:00,CUST0014,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,15%,₹ 48,₹ 272,Credit Card,Completed
+ORD00312,18-09-2025,13:45:00,CUST0123,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,0%,₹ 0,₹ 560,Cash,Completed
+ORD00313,01-11-2025,11:00:00,CUST0068,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 0,UPI,Returned
+ORD00314,16-12-2025,12:45:00,CUST0009,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00315,31-01-2025,22:45:00,CUST0257,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,15%,₹ 24,₹ 136,Credit Card,Completed
+ORD00316,02-10-2025,18:15:00,CUST0041,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,Cash,Completed
+ORD00317,20-07-2025,19:00:00,CUST0123,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,5%,₹ 18,₹ 342,UPI,Completed
+ORD00318,10-11-2025,19:00:00,CUST0337,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,Credit Card,Completed
+ORD00319,26-12-2025,10:15:00,CUST0268,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,Cash,Completed
+ORD00320,18-05-2025,21:00:00,CUST0172,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Credit Card,Completed
+ORD00321,31-12-2025,19:00:00,CUST0185,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,10%,₹ 26,₹ 234,UPI,Completed
+ORD00322,11-05-2025,22:00:00,CUST0060,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,15%,₹ 29,₹ 162,UPI,Completed
+ORD00323,07-01-2025,13:00:00,CUST0077,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,UPI,Completed
+ORD00324,08-05-2025,16:30:00,CUST0293,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00325,22-09-2025,10:45:00,CUST0145,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,Credit Card,Completed
+ORD00326,22-08-2025,10:30:00,CUST0156,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,10%,₹ 31,₹ 279,Credit Card,Completed
+ORD00327,10-09-2025,22:15:00,CUST0126,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,10%,₹ 5,₹ 41,UPI,Completed
+ORD00328,27-06-2025,20:00:00,CUST0337,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00329,02-05-2025,16:45:00,CUST0144,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00330,10-07-2025,17:00:00,CUST0069,Curry House,Wardha,Indian,Butter Naan,2,₹ 45,10%,₹ 9,₹ 81,Cash,Completed
+ORD00331,01-02-2025,16:15:00,CUST0162,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,0%,₹ 0,₹ 580,Debit Card,Completed
+ORD00332,20-05-2025,13:00:00,CUST0300,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00333,10-06-2025,16:00:00,CUST0232,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 190,UPI,Completed
+ORD00334,18-12-2025,14:00:00,CUST0076,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,UPI,Completed
+ORD00335,26-01-2025,20:30:00,CUST0016,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00336,22-02-2025,22:15:00,CUST0114,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00337,27-11-2025,11:30:00,CUST0012,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,0%,₹ 0,₹ 0,Debit Card,Cancelled
+ORD00338,17-02-2025,22:30:00,CUST0026,Curry House,Wardha,Indian,Butter Naan,3,₹ 45,5%,₹ 7,₹ 128,UPI,Completed
+ORD00339,22-07-2025,17:00:00,CUST0089,Dragon Express,Wardha,Chinese,Spring Rolls,3,₹ 130,5%,₹ 20,₹ 371,UPI,Completed
+ORD00340,18-03-2025,10:15:00,CUST0211,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,5%,₹ 6,₹ 114,Debit Card,Completed
+ORD00341,16-07-2025,12:45:00,CUST0128,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,10%,₹ 26,₹ 234,Cash,Completed
+ORD00342,03-07-2025,17:45:00,CUST0258,Pizza Point,Pune,Italian,Margherita Pizza,5,₹ 250,10%,₹ 125,"₹ 1,125",UPI,Completed
+ORD00343,02-11-2025,13:00:00,CUST0030,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Credit Card,Completed
+ORD00344,30-04-2025,12:00:00,CUST0137,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 440,Cash,Completed
+ORD00345,18-07-2025,15:15:00,CUST0163,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,10%,₹ 36,₹ 324,Credit Card,Completed
+ORD00346,30-06-2025,19:15:00,CUST0253,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,0%,₹ 0,₹ 260,Cash,Completed
+ORD00347,29-01-2025,13:15:00,CUST0001,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,5%,₹ 16,₹ 304,UPI,Completed
+ORD00348,24-06-2025,21:15:00,CUST0031,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00349,27-09-2025,15:00:00,CUST0203,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,15%,₹ 57,₹ 323,Cash,Completed
+ORD00350,22-03-2025,21:45:00,CUST0333,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,5%,₹ 7,₹ 133,UPI,Completed
+ORD00351,29-10-2025,12:45:00,CUST0151,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,15%,₹ 18,₹ 102,UPI,Completed
+ORD00352,18-10-2025,10:15:00,CUST0114,Spice Route,Pune,Indian,Butter Naan,3,₹ 45,10%,₹ 14,₹ 122,Cash,Completed
+ORD00353,09-02-2025,13:30:00,CUST0326,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 0,Debit Card,Returned
+ORD00354,16-05-2025,13:15:00,CUST0132,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00355,03-08-2025,12:45:00,CUST0180,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,5%,₹ 12,₹ 228,Cash,Completed
+ORD00356,23-10-2025,20:15:00,CUST0018,Wok & Roll,Mumbai,Chinese,Spring Rolls,3,₹ 130,0%,₹ 0,₹ 390,UPI,Completed
+ORD00357,07-02-2025,15:15:00,CUST0039,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,4,₹ 140,0%,₹ 0,₹ 560,Cash,Completed
+ORD00358,11-11-2025,17:00:00,CUST0085,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,15%,₹ 48,₹ 272,Cash,Completed
+ORD00359,19-06-2025,13:15:00,CUST0277,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,10%,₹ 24,₹ 216,UPI,Completed
+ORD00360,26-01-2025,16:45:00,CUST0002,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,0%,₹ 0,₹ 310,UPI,Completed
+ORD00361,03-09-2025,13:00:00,CUST0327,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,0%,₹ 0,₹ 520,UPI,Completed
+ORD00362,07-06-2025,22:45:00,CUST0136,Wok & Roll,Mumbai,Chinese,Spring Rolls,3,₹ 130,15%,₹ 59,₹ 332,UPI,Completed
+ORD00363,15-07-2025,15:15:00,CUST0226,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,UPI,Completed
+ORD00364,19-03-2025,22:00:00,CUST0278,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00365,18-07-2025,18:45:00,CUST0244,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,15%,₹ 57,₹ 0,Cash,Cancelled
+ORD00366,22-07-2025,21:00:00,CUST0293,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,10%,₹ 5,₹ 41,Credit Card,Completed
+ORD00367,18-08-2025,12:15:00,CUST0065,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00368,18-11-2025,12:30:00,CUST0035,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,UPI,Completed
+ORD00369,22-05-2025,18:45:00,CUST0320,Pizza Point,Pune,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00370,17-03-2025,19:00:00,CUST0052,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,10%,₹ 29,₹ 0,Credit Card,Cancelled
+ORD00371,16-05-2025,16:45:00,CUST0020,Pizza Point,Pune,Italian,Garlic Bread,3,₹ 120,5%,₹ 18,₹ 342,UPI,Completed
+ORD00372,15-12-2025,21:45:00,CUST0122,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,2,₹ 240,0%,₹ 0,₹ 480,UPI,Completed
+ORD00373,11-01-2025,15:30:00,CUST0051,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,3,₹ 220,5%,₹ 33,₹ 627,Debit Card,Completed
+ORD00374,15-08-2025,22:30:00,CUST0310,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,Cash,Completed
+ORD00375,28-07-2025,21:45:00,CUST0029,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,Cash,Completed
+ORD00376,17-09-2025,16:15:00,CUST0292,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,10%,₹ 25,₹ 225,UPI,Completed
+ORD00377,08-05-2025,10:45:00,CUST0102,Curry House,Wardha,Indian,Veg Thali,3,₹ 180,0%,₹ 0,₹ 540,UPI,Completed
+ORD00378,05-03-2025,20:00:00,CUST0305,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,5%,₹ 14,₹ 266,UPI,Completed
+ORD00379,13-05-2025,21:00:00,CUST0026,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,5%,₹ 11,₹ 209,UPI,Completed
+ORD00380,28-11-2025,13:15:00,CUST0263,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,5%,₹ 29,₹ 542,UPI,Completed
+ORD00381,28-11-2025,12:00:00,CUST0157,Spice Route,Pune,Indian,Butter Naan,4,₹ 45,10%,₹ 18,₹ 162,Credit Card,Completed
+ORD00382,28-06-2025,17:30:00,CUST0347,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,0%,₹ 0,₹ 930,Cash,Completed
+ORD00383,04-01-2025,18:30:00,CUST0312,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00384,22-05-2025,20:30:00,CUST0336,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,Credit Card,Completed
+ORD00385,04-05-2025,10:45:00,CUST0072,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,15%,₹ 42,₹ 238,Credit Card,Completed
+ORD00386,03-08-2025,16:45:00,CUST0293,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,Credit Card,Completed
+ORD00387,23-11-2025,22:45:00,CUST0184,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,15%,₹ 30,₹ 170,Cash,Completed
+ORD00388,30-08-2025,12:30:00,CUST0094,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Debit Card,Completed
+ORD00389,25-04-2025,21:30:00,CUST0191,The Burger Hub,Nashik,Fast Food,Veg Burger,1,₹ 130,0%,₹ 0,₹ 130,UPI,Completed
+ORD00390,29-08-2025,10:00:00,CUST0257,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,0%,₹ 0,₹ 930,UPI,Completed
+ORD00391,19-03-2025,12:15:00,CUST0235,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,10%,₹ 15,₹ 135,UPI,Completed
+ORD00392,20-11-2025,12:30:00,CUST0232,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,0%,₹ 0,₹ 500,UPI,Completed
+ORD00393,15-02-2025,12:45:00,CUST0220,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,5%,₹ 23,₹ 437,Debit Card,Completed
+ORD00394,13-04-2025,21:30:00,CUST0272,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00395,26-06-2025,14:15:00,CUST0302,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,10%,₹ 18,₹ 162,UPI,Completed
+ORD00396,29-05-2025,17:30:00,CUST0069,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,15%,₹ 26,₹ 145,UPI,Completed
+ORD00397,26-03-2025,22:45:00,CUST0068,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 440,UPI,Completed
+ORD00398,31-12-2025,20:00:00,CUST0131,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,15%,₹ 27,₹ 153,Credit Card,Completed
+ORD00399,25-01-2025,20:00:00,CUST0025,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,Credit Card,Completed
+ORD00400,08-10-2025,14:45:00,CUST0323,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,UPI,Completed
+ORD00401,19-05-2025,19:15:00,CUST0262,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,0%,₹ 0,₹ 580,Credit Card,Completed
+ORD00402,24-02-2025,17:15:00,CUST0268,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00403,21-01-2025,18:45:00,CUST0247,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,15%,₹ 24,₹ 0,UPI,Cancelled
+ORD00404,26-02-2025,19:45:00,CUST0262,Spice Route,Pune,Indian,Paneer Butter Masala,2,₹ 240,0%,₹ 0,₹ 480,UPI,Completed
+ORD00405,22-08-2025,14:30:00,CUST0090,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Debit Card,Completed
+ORD00406,10-06-2025,16:00:00,CUST0005,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,0%,₹ 0,₹ 930,Credit Card,Completed
+ORD00407,13-08-2025,19:30:00,CUST0191,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Credit Card,Completed
+ORD00408,22-08-2025,14:45:00,CUST0216,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,Cash,Completed
+ORD00409,31-01-2025,12:00:00,CUST0248,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,10%,₹ 25,₹ 225,Credit Card,Completed
+ORD00410,03-07-2025,19:00:00,CUST0067,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,15%,₹ 45,₹ 255,Cash,Completed
+ORD00411,14-08-2025,10:00:00,CUST0007,Green Bowl,Nagpur,Healthy,Quinoa Bowl,3,₹ 260,0%,₹ 0,₹ 780,Credit Card,Completed
+ORD00412,09-12-2025,15:00:00,CUST0128,Pizza Point,Pune,Italian,White Sauce Pasta,4,₹ 230,15%,₹ 138,₹ 782,Cash,Completed
+ORD00413,13-10-2025,19:00:00,CUST0259,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,3,₹ 240,0%,₹ 0,₹ 720,Credit Card,Completed
+ORD00414,09-09-2025,15:15:00,CUST0026,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,0%,₹ 0,₹ 150,Cash,Completed
+ORD00415,01-05-2025,11:45:00,CUST0230,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,10%,₹ 32,₹ 288,UPI,Completed
+ORD00416,12-09-2025,21:00:00,CUST0019,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,5%,₹ 7,₹ 133,Cash,Completed
+ORD00417,13-11-2025,20:30:00,CUST0106,Spice Route,Pune,Indian,Paneer Butter Masala,3,₹ 240,10%,₹ 72,₹ 648,Cash,Completed
+ORD00418,28-01-2025,13:45:00,CUST0308,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,UPI,Completed
+ORD00419,04-12-2025,13:00:00,CUST0150,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,15%,₹ 24,₹ 136,Cash,Completed
+ORD00420,26-03-2025,17:15:00,CUST0210,The Burger Hub,Nashik,Fast Food,Veg Burger,1,₹ 130,15%,₹ 20,₹ 111,UPI,Completed
+ORD00421,21-07-2025,13:45:00,CUST0174,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 190,UPI,Completed
+ORD00422,11-12-2025,19:00:00,CUST0235,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,4,₹ 290,5%,₹ 58,"₹ 1,102",Cash,Completed
+ORD00423,03-01-2025,18:00:00,CUST0300,Pizza Point,Pune,Italian,White Sauce Pasta,4,₹ 230,5%,₹ 46,₹ 874,Cash,Completed
+ORD00424,30-03-2025,21:15:00,CUST0308,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,15%,₹ 69,₹ 391,Cash,Completed
+ORD00425,08-11-2025,21:15:00,CUST0151,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00426,25-12-2025,21:30:00,CUST0161,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Credit Card,Completed
+ORD00427,16-11-2025,21:30:00,CUST0068,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,15%,₹ 35,₹ 196,Debit Card,Completed
+ORD00428,30-06-2025,18:45:00,CUST0214,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,15%,₹ 36,₹ 204,Credit Card,Completed
+ORD00429,05-08-2025,22:00:00,CUST0196,Pizza Point,Pune,Italian,Garlic Bread,3,₹ 120,0%,₹ 0,₹ 360,UPI,Completed
+ORD00430,24-03-2025,14:30:00,CUST0152,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,UPI,Completed
+ORD00431,20-08-2025,11:15:00,CUST0200,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,10%,₹ 25,₹ 225,UPI,Completed
+ORD00432,15-07-2025,16:45:00,CUST0161,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 0,Debit Card,Cancelled
+ORD00433,14-04-2025,19:45:00,CUST0332,Spice Route,Pune,Indian,Paneer Butter Masala,2,₹ 240,15%,₹ 72,₹ 408,UPI,Completed
+ORD00434,10-04-2025,14:45:00,CUST0039,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,15%,₹ 57,₹ 323,UPI,Completed
+ORD00435,08-08-2025,14:30:00,CUST0131,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,10%,₹ 25,₹ 225,UPI,Completed
+ORD00436,15-06-2025,19:00:00,CUST0316,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,15%,₹ 23,₹ 128,Credit Card,Completed
+ORD00437,09-10-2025,15:00:00,CUST0270,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,0%,₹ 0,₹ 930,UPI,Completed
+ORD00438,23-03-2025,16:45:00,CUST0110,Pasta Corner,Nagpur,Italian,Margherita Pizza,3,₹ 250,0%,₹ 0,₹ 750,Credit Card,Completed
+ORD00439,13-11-2025,18:45:00,CUST0005,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,15%,₹ 21,₹ 0,UPI,Returned
+ORD00440,25-11-2025,19:15:00,CUST0165,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,15%,₹ 24,₹ 0,UPI,Cancelled
+ORD00441,25-05-2025,10:30:00,CUST0229,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,10%,₹ 13,₹ 117,Cash,Completed
+ORD00442,21-09-2025,11:00:00,CUST0274,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,10%,₹ 26,₹ 234,UPI,Completed
+ORD00443,20-04-2025,20:45:00,CUST0276,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 380,Credit Card,Completed
+ORD00444,20-03-2025,10:45:00,CUST0045,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,0%,₹ 0,₹ 580,UPI,Completed
+ORD00445,22-10-2025,13:30:00,CUST0323,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,5%,₹ 12,₹ 228,UPI,Completed
+ORD00446,02-03-2025,18:00:00,CUST0033,The Burger Hub,Nashik,Fast Food,Veg Burger,1,₹ 130,10%,₹ 13,₹ 117,Credit Card,Completed
+ORD00447,07-02-2025,15:00:00,CUST0155,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,15%,₹ 51,₹ 289,Cash,Completed
+ORD00448,05-12-2025,10:45:00,CUST0070,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,0%,₹ 0,₹ 310,Credit Card,Completed
+ORD00449,15-03-2025,14:30:00,CUST0284,Pizza Point,Pune,Italian,Garlic Bread,4,₹ 120,0%,₹ 0,₹ 0,Debit Card,Cancelled
+ORD00450,21-10-2025,19:45:00,CUST0157,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,UPI,Completed
+ORD00451,27-11-2025,18:15:00,CUST0316,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,0%,₹ 0,₹ 100,Credit Card,Completed
+ORD00452,18-10-2025,10:45:00,CUST0149,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,Credit Card,Completed
+ORD00453,25-10-2025,17:30:00,CUST0336,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,15%,₹ 42,₹ 238,UPI,Completed
+ORD00454,10-04-2025,15:45:00,CUST0338,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,10%,₹ 26,₹ 234,UPI,Completed
+ORD00455,06-07-2025,22:30:00,CUST0003,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00456,04-07-2025,12:30:00,CUST0229,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,5%,₹ 2,₹ 43,UPI,Completed
+ORD00457,31-03-2025,20:00:00,CUST0276,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,0%,₹ 0,₹ 620,UPI,Completed
+ORD00458,17-09-2025,20:00:00,CUST0208,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,3,₹ 170,10%,₹ 51,₹ 459,Credit Card,Completed
+ORD00459,06-10-2025,18:45:00,CUST0188,Curry House,Wardha,Indian,Paneer Butter Masala,2,₹ 240,0%,₹ 0,₹ 480,UPI,Completed
+ORD00460,14-09-2025,18:00:00,CUST0006,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,10%,₹ 16,₹ 144,Credit Card,Completed
+ORD00461,13-03-2025,17:15:00,CUST0338,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,10%,₹ 38,₹ 342,Debit Card,Completed
+ORD00462,21-01-2025,13:45:00,CUST0190,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,4,₹ 320,0%,₹ 0,"₹ 1,280",UPI,Completed
+ORD00463,21-08-2025,10:00:00,CUST0053,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 0,Credit Card,Returned
+ORD00464,15-05-2025,19:15:00,CUST0188,Pizza Point,Pune,Italian,Garlic Bread,3,₹ 120,5%,₹ 18,₹ 342,Cash,Completed
+ORD00465,25-04-2025,18:45:00,CUST0250,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00466,13-03-2025,17:15:00,CUST0330,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,10%,₹ 34,₹ 306,UPI,Completed
+ORD00467,05-11-2025,21:00:00,CUST0170,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 219,Credit Card,Completed
+ORD00468,30-10-2025,12:45:00,CUST0066,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Cash,Completed
+ORD00469,21-01-2025,19:15:00,CUST0093,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,Cash,Completed
+ORD00470,05-12-2025,14:00:00,CUST0242,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,3,₹ 290,10%,₹ 87,₹ 783,Debit Card,Completed
+ORD00471,04-11-2025,12:15:00,CUST0136,Pasta Corner,Nagpur,Italian,White Sauce Pasta,3,₹ 230,10%,₹ 69,₹ 621,UPI,Completed
+ORD00472,05-02-2025,13:45:00,CUST0009,The Burger Hub,Nashik,Fast Food,Wrap,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00473,07-11-2025,11:15:00,CUST0308,Pizza Point,Pune,Italian,Farmhouse Pizza,3,₹ 320,10%,₹ 96,₹ 864,UPI,Completed
+ORD00474,04-12-2025,12:00:00,CUST0333,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,15%,₹ 38,₹ 213,UPI,Completed
+ORD00475,24-12-2025,18:45:00,CUST0196,Tandoori Tales,Mumbai,North Indian,Jeera Rice,3,₹ 150,5%,₹ 23,₹ 428,UPI,Completed
+ORD00476,11-05-2025,17:15:00,CUST0146,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00477,03-01-2025,21:00:00,CUST0267,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,UPI,Completed
+ORD00478,24-02-2025,12:45:00,CUST0134,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00479,15-12-2025,16:15:00,CUST0248,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,10%,₹ 30,₹ 270,UPI,Completed
+ORD00480,07-06-2025,19:30:00,CUST0071,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,5%,₹ 16,₹ 304,Credit Card,Completed
+ORD00481,25-12-2025,12:00:00,CUST0174,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,5%,₹ 10,₹ 181,Credit Card,Completed
+ORD00482,22-11-2025,10:00:00,CUST0308,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,5%,₹ 9,₹ 162,UPI,Completed
+ORD00483,10-02-2025,19:00:00,CUST0315,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,5%,₹ 8,₹ 152,Cash,Completed
+ORD00484,30-01-2025,22:15:00,CUST0006,Sushi Central,Pune,Japanese,Tempura Veggies,4,₹ 260,5%,₹ 52,₹ 988,UPI,Completed
+ORD00485,03-11-2025,18:15:00,CUST0019,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,15%,₹ 18,₹ 102,UPI,Completed
+ORD00486,22-05-2025,22:45:00,CUST0208,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,Cash,Completed
+ORD00487,05-02-2025,11:30:00,CUST0299,Pizza Point,Pune,Italian,Margherita Pizza,2,₹ 250,10%,₹ 50,₹ 450,UPI,Completed
+ORD00488,10-04-2025,17:45:00,CUST0090,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,0%,₹ 0,₹ 560,UPI,Completed
+ORD00489,24-06-2025,11:30:00,CUST0129,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,10%,₹ 34,₹ 306,Credit Card,Completed
+ORD00490,23-06-2025,22:45:00,CUST0015,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,10%,₹ 66,₹ 594,Cash,Completed
+ORD00491,23-04-2025,20:15:00,CUST0181,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,5%,₹ 14,₹ 266,Cash,Completed
+ORD00492,17-02-2025,16:30:00,CUST0244,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00493,16-12-2025,13:45:00,CUST0124,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00494,08-05-2025,19:30:00,CUST0062,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,Debit Card,Completed
+ORD00495,05-10-2025,10:45:00,CUST0253,Green Bowl,Nagpur,Healthy,Quinoa Bowl,2,₹ 260,0%,₹ 0,₹ 520,Debit Card,Completed
+ORD00496,19-09-2025,14:45:00,CUST0066,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,10%,₹ 32,₹ 288,UPI,Completed
+ORD00497,17-01-2025,18:30:00,CUST0090,Tandoori Tales,Mumbai,North Indian,Butter Chicken,4,₹ 330,15%,₹ 198,"₹ 1,122",UPI,Completed
+ORD00498,05-01-2025,10:15:00,CUST0167,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,UPI,Completed
+ORD00499,02-05-2025,14:45:00,CUST0188,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00500,10-07-2025,15:45:00,CUST0293,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00501,19-05-2025,22:15:00,CUST0101,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,5%,₹ 29,₹ 542,UPI,Completed
+ORD00502,01-04-2025,16:45:00,CUST0265,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,3,₹ 320,15%,₹ 144,₹ 816,Cash,Completed
+ORD00503,15-10-2025,19:00:00,CUST0084,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,15%,₹ 24,₹ 136,UPI,Completed
+ORD00504,19-02-2025,17:30:00,CUST0287,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,0%,₹ 0,₹ 930,Cash,Completed
+ORD00505,04-03-2025,15:15:00,CUST0333,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,15%,₹ 47,₹ 264,Cash,Completed
+ORD00506,19-09-2025,17:45:00,CUST0315,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,5%,₹ 16,₹ 295,UPI,Completed
+ORD00507,22-06-2025,16:45:00,CUST0041,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,UPI,Completed
+ORD00508,30-05-2025,21:30:00,CUST0139,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Debit Card,Completed
+ORD00509,05-04-2025,10:15:00,CUST0129,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,15%,₹ 24,₹ 136,Debit Card,Completed
+ORD00510,22-02-2025,11:00:00,CUST0281,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,5%,₹ 10,₹ 0,UPI,Cancelled
+ORD00511,13-11-2025,12:00:00,CUST0159,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,5%,₹ 15,₹ 276,UPI,Completed
+ORD00512,09-03-2025,18:15:00,CUST0183,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,15%,₹ 93,₹ 527,Debit Card,Completed
+ORD00513,04-10-2025,14:45:00,CUST0277,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,15%,₹ 24,₹ 136,UPI,Completed
+ORD00514,22-11-2025,19:45:00,CUST0274,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,15%,₹ 39,₹ 221,UPI,Completed
+ORD00515,15-02-2025,17:30:00,CUST0080,The Burger Hub,Nashik,Fast Food,Wrap,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00516,29-08-2025,18:00:00,CUST0245,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,UPI,Completed
+ORD00517,04-01-2025,18:30:00,CUST0224,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,10%,₹ 30,₹ 270,UPI,Completed
+ORD00518,23-04-2025,14:00:00,CUST0265,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,3,₹ 320,0%,₹ 0,₹ 960,Credit Card,Completed
+ORD00519,30-09-2025,22:30:00,CUST0094,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00520,20-05-2025,21:45:00,CUST0078,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,0%,₹ 0,₹ 260,UPI,Completed
+ORD00521,22-02-2025,14:30:00,CUST0005,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,UPI,Completed
+ORD00522,25-06-2025,16:30:00,CUST0191,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,5%,₹ 25,₹ 475,UPI,Completed
+ORD00523,16-03-2025,10:30:00,CUST0279,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00524,07-01-2025,11:15:00,CUST0127,Curry House,Wardha,Indian,Dal Tadka,3,₹ 160,5%,₹ 24,₹ 456,Credit Card,Completed
+ORD00525,18-02-2025,18:15:00,CUST0160,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,15%,₹ 27,₹ 153,Debit Card,Completed
+ORD00526,09-10-2025,18:00:00,CUST0153,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,15%,₹ 75,₹ 425,UPI,Completed
+ORD00527,01-05-2025,20:45:00,CUST0142,Spice Route,Pune,Indian,Veg Thali,4,₹ 180,0%,₹ 0,₹ 720,Cash,Completed
+ORD00528,22-01-2025,19:45:00,CUST0191,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,Credit Card,Completed
+ORD00529,18-12-2025,19:30:00,CUST0031,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,15%,₹ 54,₹ 0,UPI,Cancelled
+ORD00530,30-04-2025,15:30:00,CUST0099,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,UPI,Completed
+ORD00531,09-05-2025,10:45:00,CUST0151,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,10%,₹ 30,₹ 270,Cash,Completed
+ORD00532,06-10-2025,15:30:00,CUST0307,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,0%,₹ 0,₹ 300,Debit Card,Completed
+ORD00533,21-03-2025,17:30:00,CUST0188,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,UPI,Completed
+ORD00534,10-01-2025,19:30:00,CUST0165,Pizza Point,Pune,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,Credit Card,Completed
+ORD00535,16-12-2025,17:15:00,CUST0210,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,Cash,Completed
+ORD00536,04-02-2025,10:15:00,CUST0104,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,UPI,Completed
+ORD00537,25-11-2025,16:45:00,CUST0303,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,15%,₹ 36,₹ 204,UPI,Completed
+ORD00538,06-02-2025,10:15:00,CUST0240,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,0%,₹ 0,₹ 200,Credit Card,Completed
+ORD00539,01-08-2025,15:00:00,CUST0271,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00540,21-04-2025,18:00:00,CUST0273,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00541,02-04-2025,18:45:00,CUST0296,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,15%,₹ 54,₹ 306,UPI,Completed
+ORD00542,27-03-2025,22:15:00,CUST0173,Green Bowl,Nagpur,Healthy,Fruit Bowl,3,₹ 140,10%,₹ 42,₹ 378,Cash,Completed
+ORD00543,11-06-2025,18:30:00,CUST0325,Pizza Point,Pune,Italian,Farmhouse Pizza,4,₹ 320,5%,₹ 64,"₹ 1,216",UPI,Completed
+ORD00544,20-04-2025,16:30:00,CUST0230,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,5%,₹ 10,₹ 190,Debit Card,Completed
+ORD00545,02-11-2025,10:15:00,CUST0004,Spice Route,Pune,Indian,Paneer Butter Masala,5,₹ 240,0%,₹ 0,₹ 0,UPI,Returned
+ORD00546,12-01-2025,22:30:00,CUST0285,Curry House,Wardha,Indian,Veg Thali,3,₹ 180,10%,₹ 54,₹ 0,Cash,Cancelled
+ORD00547,24-08-2025,15:15:00,CUST0299,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 190,UPI,Completed
+ORD00548,24-07-2025,19:15:00,CUST0167,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,15%,₹ 47,₹ 264,Credit Card,Completed
+ORD00549,20-12-2025,21:00:00,CUST0020,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,3,₹ 320,0%,₹ 0,₹ 960,Credit Card,Completed
+ORD00550,29-01-2025,22:30:00,CUST0214,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 124,Debit Card,Completed
+ORD00551,05-11-2025,10:45:00,CUST0022,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,10%,₹ 38,₹ 342,UPI,Completed
+ORD00552,24-12-2025,13:15:00,CUST0202,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,15%,₹ 29,₹ 162,Debit Card,Completed
+ORD00553,29-05-2025,22:45:00,CUST0043,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,UPI,Completed
+ORD00554,24-07-2025,18:45:00,CUST0070,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,Cash,Completed
+ORD00555,20-10-2025,13:15:00,CUST0221,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00556,31-07-2025,16:30:00,CUST0177,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,Cash,Completed
+ORD00557,29-06-2025,19:45:00,CUST0023,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Debit Card,Completed
+ORD00558,21-03-2025,22:00:00,CUST0125,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,0%,₹ 0,₹ 360,Debit Card,Completed
+ORD00559,22-12-2025,22:00:00,CUST0012,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,5%,₹ 6,₹ 114,UPI,Completed
+ORD00560,25-09-2025,22:30:00,CUST0073,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Credit Card,Completed
+ORD00561,06-12-2025,18:00:00,CUST0146,Spice Route,Pune,Indian,Butter Naan,2,₹ 45,0%,₹ 0,₹ 90,UPI,Completed
+ORD00562,02-12-2025,10:00:00,CUST0340,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00563,29-11-2025,16:15:00,CUST0051,The Burger Hub,Nashik,Fast Food,Veg Burger,1,₹ 130,10%,₹ 13,₹ 0,Debit Card,Cancelled
+ORD00564,14-09-2025,17:00:00,CUST0157,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,10%,₹ 26,₹ 234,UPI,Completed
+ORD00565,17-12-2025,15:30:00,CUST0257,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00566,16-01-2025,18:30:00,CUST0202,Spice Route,Pune,Indian,Dal Tadka,3,₹ 160,0%,₹ 0,₹ 480,Cash,Completed
+ORD00567,14-12-2025,19:15:00,CUST0079,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00568,05-10-2025,12:15:00,CUST0278,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,10%,₹ 26,₹ 234,Credit Card,Completed
+ORD00569,28-12-2025,18:15:00,CUST0336,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,Debit Card,Completed
+ORD00570,30-09-2025,21:00:00,CUST0016,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,Credit Card,Completed
+ORD00571,23-11-2025,21:30:00,CUST0055,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,UPI,Completed
+ORD00572,10-11-2025,13:15:00,CUST0184,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00573,06-11-2025,17:30:00,CUST0252,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,5%,₹ 15,₹ 285,UPI,Completed
+ORD00574,29-07-2025,22:00:00,CUST0114,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 0,Credit Card,Cancelled
+ORD00575,13-08-2025,19:45:00,CUST0127,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,UPI,Completed
+ORD00576,21-07-2025,19:00:00,CUST0234,Spice Route,Pune,Indian,Butter Naan,2,₹ 45,5%,₹ 5,₹ 86,Credit Card,Completed
+ORD00577,22-07-2025,21:00:00,CUST0323,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,10%,₹ 36,₹ 324,Debit Card,Completed
+ORD00578,05-06-2025,22:30:00,CUST0151,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Cash,Completed
+ORD00579,27-11-2025,17:00:00,CUST0093,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,Credit Card,Completed
+ORD00580,15-06-2025,17:00:00,CUST0104,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Debit Card,Completed
+ORD00581,29-11-2025,21:15:00,CUST0047,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00582,29-12-2025,16:15:00,CUST0023,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,5%,₹ 11,₹ 209,Credit Card,Completed
+ORD00583,16-03-2025,12:00:00,CUST0229,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,0%,₹ 0,₹ 100,UPI,Completed
+ORD00584,14-04-2025,10:30:00,CUST0256,Pasta Corner,Nagpur,Italian,Margherita Pizza,3,₹ 250,5%,₹ 38,₹ 713,Cash,Completed
+ORD00585,29-10-2025,20:45:00,CUST0041,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,5%,₹ 2,₹ 43,Cash,Completed
+ORD00586,23-05-2025,19:15:00,CUST0029,Spice Route,Pune,Indian,Veg Thali,3,₹ 180,0%,₹ 0,₹ 540,Cash,Completed
+ORD00587,08-12-2025,19:30:00,CUST0026,Spice Route,Pune,Indian,Veg Thali,3,₹ 180,0%,₹ 0,₹ 540,UPI,Completed
+ORD00588,09-11-2025,20:15:00,CUST0297,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,15%,₹ 69,₹ 0,UPI,Cancelled
+ORD00589,15-06-2025,15:45:00,CUST0282,Spice Route,Pune,Indian,Paneer Butter Masala,2,₹ 240,5%,₹ 24,₹ 456,UPI,Completed
+ORD00590,21-05-2025,15:45:00,CUST0108,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,15%,₹ 23,₹ 128,Cash,Completed
+ORD00591,19-12-2025,19:30:00,CUST0133,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,Cash,Completed
+ORD00592,11-11-2025,19:45:00,CUST0255,Dragon Express,Wardha,Chinese,Fried Rice,4,₹ 160,15%,₹ 96,₹ 544,Cash,Completed
+ORD00593,10-04-2025,10:00:00,CUST0061,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,15%,₹ 69,₹ 391,Credit Card,Completed
+ORD00594,20-06-2025,15:15:00,CUST0145,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00595,09-10-2025,15:00:00,CUST0175,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00596,10-04-2025,15:30:00,CUST0243,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,3,₹ 170,5%,₹ 26,₹ 0,Credit Card,Cancelled
+ORD00597,24-08-2025,18:30:00,CUST0029,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,5%,₹ 16,₹ 304,Credit Card,Completed
+ORD00598,11-06-2025,18:00:00,CUST0170,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 442,Credit Card,Completed
+ORD00599,24-05-2025,10:30:00,CUST0274,The Burger Hub,Nashik,Fast Food,Veg Burger,4,₹ 130,15%,₹ 78,₹ 0,Credit Card,Returned
+ORD00600,01-03-2025,22:30:00,CUST0017,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,UPI,Completed
+ORD00601,10-07-2025,17:30:00,CUST0090,Wok & Roll,Mumbai,Chinese,Spring Rolls,3,₹ 130,0%,₹ 0,₹ 390,UPI,Completed
+ORD00602,16-08-2025,18:00:00,CUST0079,Spice Route,Pune,Indian,Veg Thali,4,₹ 180,10%,₹ 72,₹ 648,UPI,Completed
+ORD00603,15-03-2025,22:00:00,CUST0347,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,10%,₹ 44,₹ 396,Debit Card,Completed
+ORD00604,25-09-2025,11:00:00,CUST0305,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,Debit Card,Completed
+ORD00605,22-02-2025,18:30:00,CUST0328,The Burger Hub,Nashik,Fast Food,Wrap,3,₹ 160,0%,₹ 0,₹ 480,Debit Card,Completed
+ORD00606,22-05-2025,18:30:00,CUST0061,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,15%,₹ 15,₹ 85,UPI,Completed
+ORD00607,15-11-2025,18:00:00,CUST0282,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,UPI,Completed
+ORD00608,29-03-2025,11:30:00,CUST0277,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,0%,₹ 0,₹ 240,UPI,Completed
+ORD00609,12-12-2025,10:00:00,CUST0219,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,UPI,Completed
+ORD00610,09-06-2025,15:15:00,CUST0274,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,15%,₹ 39,₹ 221,UPI,Completed
+ORD00611,24-12-2025,17:00:00,CUST0330,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,15%,₹ 23,₹ 128,Credit Card,Completed
+ORD00612,25-04-2025,12:30:00,CUST0094,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,5%,₹ 7,₹ 0,Credit Card,Cancelled
+ORD00613,16-01-2025,11:45:00,CUST0237,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,5%,₹ 7,₹ 133,Credit Card,Completed
+ORD00614,07-03-2025,18:00:00,CUST0055,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,15%,₹ 93,₹ 527,UPI,Completed
+ORD00615,25-07-2025,19:45:00,CUST0281,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00616,17-04-2025,21:45:00,CUST0291,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,5%,₹ 7,₹ 133,Credit Card,Completed
+ORD00617,09-12-2025,11:45:00,CUST0238,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,UPI,Completed
+ORD00618,27-07-2025,11:00:00,CUST0195,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,10%,₹ 13,₹ 117,UPI,Completed
+ORD00619,13-03-2025,19:00:00,CUST0077,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,15%,₹ 36,₹ 204,UPI,Completed
+ORD00620,17-08-2025,13:15:00,CUST0154,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,0%,₹ 0,₹ 620,Cash,Completed
+ORD00621,26-06-2025,11:00:00,CUST0207,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,10%,₹ 62,₹ 558,Credit Card,Completed
+ORD00622,09-10-2025,10:00:00,CUST0057,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Debit Card,Completed
+ORD00623,30-10-2025,16:30:00,CUST0196,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,UPI,Completed
+ORD00624,07-04-2025,18:45:00,CUST0214,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,UPI,Completed
+ORD00625,28-11-2025,10:15:00,CUST0337,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 219,UPI,Completed
+ORD00626,01-08-2025,17:45:00,CUST0261,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,UPI,Completed
+ORD00627,06-04-2025,16:00:00,CUST0122,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,15%,₹ 21,₹ 119,Credit Card,Completed
+ORD00628,23-10-2025,15:00:00,CUST0248,Sushi Central,Pune,Japanese,Ramen Bowl,4,₹ 310,10%,₹ 124,₹ 0,Credit Card,Cancelled
+ORD00629,10-02-2025,12:30:00,CUST0268,Wok & Roll,Mumbai,Chinese,Spring Rolls,4,₹ 130,0%,₹ 0,₹ 520,Debit Card,Completed
+ORD00630,06-12-2025,20:00:00,CUST0297,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,UPI,Completed
+ORD00631,06-01-2025,17:45:00,CUST0294,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,5%,₹ 16,₹ 304,Credit Card,Completed
+ORD00632,31-05-2025,14:15:00,CUST0156,Tandoori Tales,Mumbai,North Indian,Jeera Rice,4,₹ 150,10%,₹ 60,₹ 540,Credit Card,Completed
+ORD00633,31-08-2025,19:15:00,CUST0150,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,15%,₹ 24,₹ 136,Credit Card,Completed
+ORD00634,12-02-2025,12:00:00,CUST0130,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,UPI,Completed
+ORD00635,08-01-2025,21:00:00,CUST0078,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,10%,₹ 93,₹ 837,Cash,Completed
+ORD00636,25-12-2025,13:45:00,CUST0017,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,10%,₹ 10,₹ 90,UPI,Completed
+ORD00637,20-03-2025,17:45:00,CUST0339,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 380,UPI,Completed
+ORD00638,26-06-2025,10:30:00,CUST0027,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,UPI,Completed
+ORD00639,30-09-2025,13:45:00,CUST0243,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,5%,₹ 17,₹ 314,UPI,Completed
+ORD00640,18-08-2025,16:30:00,CUST0022,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,15%,₹ 48,₹ 0,UPI,Cancelled
+ORD00641,10-08-2025,19:30:00,CUST0051,Pizza Point,Pune,Italian,Garlic Bread,4,₹ 120,0%,₹ 0,₹ 480,UPI,Completed
+ORD00642,12-12-2025,21:15:00,CUST0100,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,10%,₹ 13,₹ 117,Cash,Completed
+ORD00643,11-12-2025,10:00:00,CUST0269,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,0%,₹ 0,₹ 240,UPI,Completed
+ORD00644,26-05-2025,14:15:00,CUST0048,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,UPI,Completed
+ORD00645,23-11-2025,11:00:00,CUST0067,Dragon Express,Wardha,Chinese,Manchurian,4,₹ 190,10%,₹ 76,₹ 684,UPI,Completed
+ORD00646,23-12-2025,12:30:00,CUST0039,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,15%,₹ 86,₹ 485,Cash,Completed
+ORD00647,08-12-2025,22:30:00,CUST0142,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,0%,₹ 0,₹ 620,Credit Card,Completed
+ORD00648,31-01-2025,14:30:00,CUST0252,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,Debit Card,Completed
+ORD00649,09-09-2025,11:15:00,CUST0112,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,5%,₹ 2,₹ 43,Cash,Completed
+ORD00650,22-02-2025,10:00:00,CUST0129,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,15%,₹ 39,₹ 221,Credit Card,Completed
+ORD00651,24-11-2025,10:00:00,CUST0078,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,Credit Card,Completed
+ORD00652,09-09-2025,17:45:00,CUST0036,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,15%,₹ 87,₹ 493,Cash,Completed
+ORD00653,04-09-2025,11:30:00,CUST0206,Spice Route,Pune,Indian,Butter Naan,4,₹ 45,0%,₹ 0,₹ 180,UPI,Completed
+ORD00654,24-06-2025,11:45:00,CUST0332,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00655,05-12-2025,13:30:00,CUST0323,Pizza Point,Pune,Italian,Margherita Pizza,4,₹ 250,0%,₹ 0,"₹ 1,000",Credit Card,Completed
+ORD00656,13-08-2025,21:15:00,CUST0013,Green Bowl,Nagpur,Healthy,Quinoa Bowl,3,₹ 260,0%,₹ 0,₹ 780,Credit Card,Completed
+ORD00657,02-02-2025,22:30:00,CUST0009,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,5%,₹ 19,₹ 361,UPI,Completed
+ORD00658,22-01-2025,16:00:00,CUST0342,Spice Route,Pune,Indian,Dal Tadka,3,₹ 160,15%,₹ 72,₹ 408,Cash,Completed
+ORD00659,30-04-2025,11:00:00,CUST0335,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,5%,₹ 23,₹ 437,UPI,Completed
+ORD00660,29-11-2025,12:00:00,CUST0158,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,Credit Card,Completed
+ORD00661,30-10-2025,11:00:00,CUST0316,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00662,14-12-2025,16:30:00,CUST0295,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,15%,₹ 7,₹ 38,Cash,Completed
+ORD00663,31-10-2025,12:30:00,CUST0073,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,0%,₹ 0,₹ 200,Credit Card,Completed
+ORD00664,13-08-2025,13:00:00,CUST0314,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,15%,₹ 36,₹ 204,UPI,Completed
+ORD00665,11-02-2025,10:00:00,CUST0334,Pasta Corner,Nagpur,Italian,Margherita Pizza,3,₹ 250,0%,₹ 0,₹ 750,Cash,Completed
+ORD00666,01-09-2025,21:15:00,CUST0139,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,15%,₹ 93,₹ 527,Cash,Completed
+ORD00667,09-11-2025,21:00:00,CUST0256,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,4,₹ 240,15%,₹ 144,₹ 816,Cash,Completed
+ORD00668,03-01-2025,18:15:00,CUST0049,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,10%,₹ 16,₹ 144,Cash,Completed
+ORD00669,17-11-2025,20:15:00,CUST0058,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Credit Card,Completed
+ORD00670,10-12-2025,10:00:00,CUST0108,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,UPI,Completed
+ORD00671,27-01-2025,18:15:00,CUST0249,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,0%,₹ 0,₹ 160,Cash,Completed
+ORD00672,31-10-2025,19:30:00,CUST0347,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,15%,₹ 57,₹ 323,Debit Card,Completed
+ORD00673,20-02-2025,13:45:00,CUST0113,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,5%,₹ 12,₹ 228,UPI,Completed
+ORD00674,12-08-2025,12:15:00,CUST0092,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 0,UPI,Cancelled
+ORD00675,20-11-2025,15:30:00,CUST0017,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,Credit Card,Completed
+ORD00676,27-08-2025,17:45:00,CUST0113,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00677,23-11-2025,19:15:00,CUST0118,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,10%,₹ 57,₹ 513,UPI,Completed
+ORD00678,21-04-2025,19:45:00,CUST0008,Pizza Point,Pune,Italian,Farmhouse Pizza,3,₹ 320,0%,₹ 0,₹ 960,Credit Card,Completed
+ORD00679,24-10-2025,13:15:00,CUST0214,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 0,Debit Card,Cancelled
+ORD00680,16-09-2025,10:45:00,CUST0051,Spice Route,Pune,Indian,Butter Naan,2,₹ 45,5%,₹ 5,₹ 86,UPI,Completed
+ORD00681,07-01-2025,21:45:00,CUST0184,Curry House,Wardha,Indian,Paneer Butter Masala,2,₹ 240,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00682,06-06-2025,12:45:00,CUST0299,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,15%,₹ 26,₹ 145,UPI,Completed
+ORD00683,27-12-2025,16:15:00,CUST0321,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,0%,₹ 0,₹ 280,UPI,Completed
+ORD00684,20-12-2025,15:00:00,CUST0314,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,Cash,Completed
+ORD00685,21-06-2025,21:00:00,CUST0187,Curry House,Wardha,Indian,Paneer Butter Masala,2,₹ 240,15%,₹ 72,₹ 408,Debit Card,Completed
+ORD00686,13-11-2025,10:30:00,CUST0287,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,Credit Card,Completed
+ORD00687,21-06-2025,13:00:00,CUST0298,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,15%,₹ 35,₹ 196,Debit Card,Completed
+ORD00688,17-05-2025,18:45:00,CUST0191,Curry House,Wardha,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,UPI,Completed
+ORD00689,30-09-2025,20:30:00,CUST0345,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,0%,₹ 0,₹ 260,Debit Card,Completed
+ORD00690,23-08-2025,11:00:00,CUST0148,Wok & Roll,Mumbai,Chinese,Manchurian,3,₹ 190,0%,₹ 0,₹ 570,Debit Card,Completed
+ORD00691,27-02-2025,21:15:00,CUST0267,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,Debit Card,Completed
+ORD00692,16-12-2025,18:15:00,CUST0228,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Credit Card,Completed
+ORD00693,12-01-2025,22:15:00,CUST0331,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,10%,₹ 16,₹ 144,UPI,Completed
+ORD00694,17-06-2025,17:45:00,CUST0068,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,10%,₹ 32,₹ 288,Debit Card,Completed
+ORD00695,27-04-2025,17:30:00,CUST0076,Sushi Central,Pune,Japanese,Veg Sushi Roll,3,₹ 280,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00696,24-03-2025,21:30:00,CUST0342,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,0%,₹ 0,₹ 300,Credit Card,Completed
+ORD00697,12-06-2025,19:15:00,CUST0095,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,UPI,Completed
+ORD00698,17-03-2025,15:45:00,CUST0274,Spice Route,Pune,Indian,Dal Tadka,4,₹ 160,0%,₹ 0,₹ 640,UPI,Completed
+ORD00699,16-03-2025,17:30:00,CUST0280,Spice Route,Pune,Indian,Butter Naan,4,₹ 45,15%,₹ 27,₹ 153,Debit Card,Completed
+ORD00700,29-05-2025,22:15:00,CUST0227,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,15%,₹ 21,₹ 119,UPI,Completed
+ORD00701,13-03-2025,20:00:00,CUST0317,Wok & Roll,Mumbai,Chinese,Spring Rolls,3,₹ 130,5%,₹ 20,₹ 371,Credit Card,Completed
+ORD00702,29-01-2025,19:15:00,CUST0143,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,0%,₹ 0,₹ 220,UPI,Completed
+ORD00703,14-02-2025,18:45:00,CUST0309,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,0%,₹ 0,₹ 260,Cash,Completed
+ORD00704,07-08-2025,15:45:00,CUST0177,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00705,16-08-2025,21:45:00,CUST0084,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,0%,₹ 0,₹ 260,Credit Card,Completed
+ORD00706,28-10-2025,19:00:00,CUST0244,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,Debit Card,Completed
+ORD00707,30-10-2025,22:45:00,CUST0328,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,5%,₹ 6,₹ 114,Debit Card,Completed
+ORD00708,30-12-2025,19:15:00,CUST0149,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,2,₹ 240,5%,₹ 24,₹ 456,Cash,Completed
+ORD00709,05-06-2025,17:45:00,CUST0079,Spice Route,Pune,Indian,Dal Tadka,3,₹ 160,0%,₹ 0,₹ 480,UPI,Completed
+ORD00710,28-05-2025,16:15:00,CUST0331,Green Bowl,Nagpur,Healthy,Quinoa Bowl,2,₹ 260,15%,₹ 78,₹ 442,UPI,Completed
+ORD00711,04-02-2025,19:30:00,CUST0224,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,10%,₹ 32,₹ 288,Debit Card,Completed
+ORD00712,22-10-2025,10:30:00,CUST0075,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,0%,₹ 0,₹ 260,UPI,Completed
+ORD00713,20-05-2025,15:45:00,CUST0025,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,UPI,Completed
+ORD00714,18-11-2025,12:00:00,CUST0279,Pizza Point,Pune,Italian,Margherita Pizza,2,₹ 250,0%,₹ 0,₹ 500,UPI,Completed
+ORD00715,24-12-2025,21:30:00,CUST0181,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,10%,₹ 14,₹ 126,Credit Card,Completed
+ORD00716,10-07-2025,22:45:00,CUST0053,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,0%,₹ 0,₹ 360,UPI,Completed
+ORD00717,14-10-2025,19:00:00,CUST0060,Pizza Point,Pune,Italian,White Sauce Pasta,3,₹ 230,0%,₹ 0,₹ 690,Credit Card,Completed
+ORD00718,20-12-2025,15:15:00,CUST0268,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,10%,₹ 5,₹ 41,Credit Card,Completed
+ORD00719,15-01-2025,21:00:00,CUST0073,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,15%,₹ 30,₹ 170,Credit Card,Completed
+ORD00720,10-02-2025,16:00:00,CUST0221,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,5%,₹ 14,₹ 266,UPI,Completed
+ORD00721,20-09-2025,19:00:00,CUST0023,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,3,₹ 170,0%,₹ 0,₹ 510,UPI,Completed
+ORD00722,05-11-2025,13:15:00,CUST0015,Spice Route,Pune,Indian,Paneer Butter Masala,3,₹ 240,0%,₹ 0,₹ 720,UPI,Completed
+ORD00723,24-03-2025,18:15:00,CUST0051,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,0%,₹ 0,₹ 260,Credit Card,Completed
+ORD00724,25-05-2025,12:00:00,CUST0110,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,0%,₹ 0,₹ 0,Debit Card,Cancelled
+ORD00725,05-04-2025,17:00:00,CUST0195,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 440,UPI,Completed
+ORD00726,10-06-2025,11:45:00,CUST0254,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Credit Card,Completed
+ORD00727,12-02-2025,15:45:00,CUST0234,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,0%,₹ 0,₹ 520,Cash,Completed
+ORD00728,16-08-2025,13:45:00,CUST0097,Sushi Central,Pune,Japanese,Tempura Veggies,4,₹ 260,5%,₹ 52,₹ 988,Credit Card,Completed
+ORD00729,12-12-2025,17:00:00,CUST0338,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,Credit Card,Completed
+ORD00730,22-12-2025,19:00:00,CUST0034,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,0%,₹ 0,₹ 190,UPI,Completed
+ORD00731,26-07-2025,11:15:00,CUST0256,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,15%,₹ 24,₹ 136,UPI,Completed
+ORD00732,26-11-2025,16:30:00,CUST0208,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,10%,₹ 32,₹ 288,Debit Card,Completed
+ORD00733,21-08-2025,11:00:00,CUST0119,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,5%,₹ 6,₹ 114,Cash,Completed
+ORD00734,28-01-2025,11:45:00,CUST0196,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Cash,Completed
+ORD00735,16-11-2025,11:00:00,CUST0253,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,10%,₹ 10,₹ 90,Credit Card,Completed
+ORD00736,09-09-2025,18:30:00,CUST0280,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,10%,₹ 32,₹ 288,UPI,Completed
+ORD00737,02-03-2025,16:45:00,CUST0227,Spice Route,Pune,Indian,Butter Naan,3,₹ 45,5%,₹ 7,₹ 128,UPI,Completed
+ORD00738,05-06-2025,21:15:00,CUST0160,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,0%,₹ 0,₹ 360,Credit Card,Completed
+ORD00739,09-09-2025,20:45:00,CUST0260,Green Bowl,Nagpur,Healthy,Quinoa Bowl,2,₹ 260,0%,₹ 0,₹ 520,UPI,Completed
+ORD00740,13-07-2025,19:30:00,CUST0165,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,0%,₹ 0,₹ 620,UPI,Completed
+ORD00741,07-07-2025,15:00:00,CUST0175,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,15%,₹ 26,₹ 145,UPI,Completed
+ORD00742,30-07-2025,15:00:00,CUST0121,Tandoori Tales,Mumbai,North Indian,Jeera Rice,5,₹ 150,0%,₹ 0,₹ 750,Cash,Completed
+ORD00743,03-02-2025,14:00:00,CUST0276,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,4,₹ 170,0%,₹ 0,₹ 680,UPI,Completed
+ORD00744,04-08-2025,14:00:00,CUST0012,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,10%,₹ 28,₹ 252,Debit Card,Completed
+ORD00745,20-02-2025,22:45:00,CUST0106,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,15%,₹ 50,₹ 281,UPI,Completed
+ORD00746,03-06-2025,15:45:00,CUST0039,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,15%,₹ 18,₹ 102,Credit Card,Completed
+ORD00747,25-01-2025,14:45:00,CUST0048,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Credit Card,Completed
+ORD00748,20-05-2025,11:45:00,CUST0040,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,Cash,Completed
+ORD00749,10-08-2025,20:30:00,CUST0129,Sushi Central,Pune,Japanese,Tempura Veggies,3,₹ 260,5%,₹ 39,₹ 741,Cash,Completed
+ORD00750,18-11-2025,21:15:00,CUST0339,Green Bowl,Nagpur,Healthy,Sprout Salad,3,₹ 150,0%,₹ 0,₹ 450,Debit Card,Completed
+ORD00751,30-09-2025,22:45:00,CUST0321,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,4,₹ 220,15%,₹ 132,₹ 0,UPI,Cancelled
+ORD00752,04-05-2025,12:30:00,CUST0164,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Debit Card,Completed
+ORD00753,17-05-2025,14:15:00,CUST0121,Wok & Roll,Mumbai,Chinese,Manchurian,3,₹ 190,10%,₹ 57,₹ 513,UPI,Completed
+ORD00754,06-05-2025,22:30:00,CUST0224,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,UPI,Completed
+ORD00755,11-03-2025,10:30:00,CUST0338,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,0%,₹ 0,₹ 180,Cash,Completed
+ORD00756,29-01-2025,11:30:00,CUST0209,Spice Route,Pune,Indian,Butter Naan,3,₹ 45,0%,₹ 0,₹ 135,Debit Card,Completed
+ORD00757,13-03-2025,13:00:00,CUST0062,Wok & Roll,Mumbai,Chinese,Spring Rolls,4,₹ 130,10%,₹ 52,₹ 468,Cash,Completed
+ORD00758,16-02-2025,13:00:00,CUST0169,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Credit Card,Completed
+ORD00759,22-04-2025,12:00:00,CUST0226,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,4,₹ 240,0%,₹ 0,₹ 960,UPI,Completed
+ORD00760,11-07-2025,21:00:00,CUST0244,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,5%,₹ 17,₹ 323,Credit Card,Completed
+ORD00761,08-07-2025,14:00:00,CUST0018,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,10%,₹ 28,₹ 252,Credit Card,Completed
+ORD00762,16-07-2025,14:30:00,CUST0063,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,15%,₹ 27,₹ 153,Cash,Completed
+ORD00763,21-07-2025,14:30:00,CUST0153,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00764,26-11-2025,16:00:00,CUST0252,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,UPI,Completed
+ORD00765,21-02-2025,12:30:00,CUST0216,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,0%,₹ 0,₹ 300,Cash,Completed
+ORD00766,15-01-2025,22:00:00,CUST0323,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,0%,₹ 0,₹ 120,UPI,Completed
+ORD00767,18-11-2025,14:30:00,CUST0081,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,UPI,Completed
+ORD00768,13-06-2025,17:45:00,CUST0134,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,3,₹ 320,0%,₹ 0,₹ 960,UPI,Completed
+ORD00769,12-04-2025,11:45:00,CUST0194,Dragon Express,Wardha,Chinese,Fried Rice,3,₹ 160,5%,₹ 24,₹ 456,Debit Card,Completed
+ORD00770,12-01-2025,18:15:00,CUST0102,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,5%,₹ 10,₹ 181,UPI,Completed
+ORD00771,08-08-2025,19:30:00,CUST0088,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Debit Card,Completed
+ORD00772,11-08-2025,22:45:00,CUST0061,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,5%,₹ 17,₹ 323,UPI,Completed
+ORD00773,17-05-2025,14:45:00,CUST0106,Curry House,Wardha,Indian,Veg Thali,4,₹ 180,5%,₹ 36,₹ 684,Cash,Completed
+ORD00774,03-08-2025,12:45:00,CUST0149,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,0%,₹ 0,₹ 520,Debit Card,Completed
+ORD00775,09-07-2025,19:45:00,CUST0069,Curry House,Wardha,Indian,Butter Naan,3,₹ 45,5%,₹ 7,₹ 128,Debit Card,Completed
+ORD00776,29-12-2025,16:30:00,CUST0031,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,2,₹ 240,10%,₹ 48,₹ 432,UPI,Completed
+ORD00777,07-11-2025,20:00:00,CUST0318,Curry House,Wardha,Indian,Butter Naan,3,₹ 45,10%,₹ 14,₹ 122,UPI,Completed
+ORD00778,14-10-2025,10:15:00,CUST0253,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,10%,₹ 15,₹ 135,Debit Card,Completed
+ORD00779,30-12-2025,18:45:00,CUST0161,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00780,24-05-2025,21:30:00,CUST0135,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,3,₹ 320,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00781,26-03-2025,15:45:00,CUST0285,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,0%,₹ 0,₹ 260,Credit Card,Completed
+ORD00782,28-01-2025,13:15:00,CUST0084,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,0%,₹ 0,₹ 260,Credit Card,Completed
+ORD00783,11-09-2025,10:45:00,CUST0288,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,5,₹ 290,15%,₹ 218,"₹ 1,233",Cash,Completed
+ORD00784,17-03-2025,11:30:00,CUST0093,Green Bowl,Nagpur,Healthy,Quinoa Bowl,3,₹ 260,0%,₹ 0,₹ 780,Credit Card,Completed
+ORD00785,06-12-2025,19:15:00,CUST0270,Pizza Point,Pune,Italian,Garlic Bread,2,₹ 120,0%,₹ 0,₹ 240,Credit Card,Completed
+ORD00786,07-05-2025,22:45:00,CUST0014,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,4,₹ 320,0%,₹ 0,"₹ 1,280",UPI,Completed
+ORD00787,24-02-2025,15:15:00,CUST0338,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 124,UPI,Completed
+ORD00788,18-06-2025,10:45:00,CUST0292,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 442,UPI,Completed
+ORD00789,29-01-2025,21:00:00,CUST0196,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,10%,₹ 16,₹ 144,UPI,Completed
+ORD00790,24-07-2025,11:00:00,CUST0199,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Credit Card,Completed
+ORD00791,01-12-2025,12:00:00,CUST0159,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,5%,₹ 26,₹ 494,Debit Card,Completed
+ORD00792,19-02-2025,15:15:00,CUST0244,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,5%,₹ 10,₹ 181,UPI,Completed
+ORD00793,05-08-2025,22:30:00,CUST0323,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 124,UPI,Completed
+ORD00794,13-12-2025,13:15:00,CUST0323,Spice Route,Pune,Indian,Dal Tadka,4,₹ 160,10%,₹ 64,₹ 0,Cash,Cancelled
+ORD00795,10-02-2025,22:45:00,CUST0154,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00796,25-01-2025,18:00:00,CUST0056,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,10%,₹ 32,₹ 0,Cash,Cancelled
+ORD00797,19-10-2025,14:30:00,CUST0258,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,1,₹ 290,0%,₹ 0,₹ 290,UPI,Completed
+ORD00798,21-07-2025,10:00:00,CUST0153,Green Bowl,Nagpur,Healthy,Sprout Salad,3,₹ 150,15%,₹ 68,₹ 383,UPI,Completed
+ORD00799,16-05-2025,15:15:00,CUST0310,Green Bowl,Nagpur,Healthy,Fruit Bowl,2,₹ 140,0%,₹ 0,₹ 280,UPI,Completed
+ORD00800,03-01-2025,16:00:00,CUST0245,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,15%,₹ 39,₹ 221,UPI,Completed
+ORD00801,12-11-2025,15:45:00,CUST0065,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,UPI,Completed
+ORD00802,23-12-2025,13:00:00,CUST0075,Curry House,Wardha,Indian,Paneer Butter Masala,3,₹ 240,15%,₹ 108,₹ 612,Cash,Completed
+ORD00803,26-08-2025,12:45:00,CUST0086,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,Debit Card,Completed
+ORD00804,19-08-2025,19:15:00,CUST0201,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,10%,₹ 14,₹ 126,UPI,Completed
+ORD00805,10-08-2025,16:45:00,CUST0284,Spice Route,Pune,Indian,Paneer Butter Masala,2,₹ 240,10%,₹ 48,₹ 432,Debit Card,Completed
+ORD00806,20-09-2025,19:45:00,CUST0271,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,0%,₹ 0,₹ 45,UPI,Completed
+ORD00807,18-05-2025,20:45:00,CUST0254,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Cash,Completed
+ORD00808,11-01-2025,12:30:00,CUST0177,The Burger Hub,Nashik,Fast Food,Wrap,2,₹ 160,5%,₹ 16,₹ 304,UPI,Completed
+ORD00809,17-12-2025,15:45:00,CUST0200,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,Debit Card,Completed
+ORD00810,24-03-2025,19:15:00,CUST0045,The Burger Hub,Nashik,Fast Food,Wrap,3,₹ 160,15%,₹ 72,₹ 408,Credit Card,Completed
+ORD00811,07-11-2025,17:00:00,CUST0156,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 219,UPI,Completed
+ORD00812,03-07-2025,14:30:00,CUST0258,Pizza Point,Pune,Italian,Margherita Pizza,5,₹ 250,0%,₹ 0,"₹ 1,250",UPI,Completed
+ORD00813,13-11-2025,13:00:00,CUST0133,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,5%,₹ 8,₹ 152,Debit Card,Completed
+ORD00814,13-10-2025,14:15:00,CUST0310,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,10%,₹ 26,₹ 234,Credit Card,Completed
+ORD00815,26-02-2025,11:00:00,CUST0260,Spice Route,Pune,Indian,Butter Naan,3,₹ 45,0%,₹ 0,₹ 135,UPI,Completed
+ORD00816,22-03-2025,21:30:00,CUST0256,Wok & Roll,Mumbai,Chinese,Manchurian,4,₹ 190,10%,₹ 76,₹ 684,Credit Card,Completed
+ORD00817,21-06-2025,12:00:00,CUST0213,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,5%,₹ 19,₹ 361,Credit Card,Completed
+ORD00818,31-08-2025,15:30:00,CUST0137,Spice Route,Pune,Indian,Veg Thali,3,₹ 180,0%,₹ 0,₹ 540,UPI,Completed
+ORD00819,06-05-2025,12:45:00,CUST0220,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,0%,₹ 0,₹ 300,UPI,Completed
+ORD00820,22-09-2025,22:30:00,CUST0075,Tandoori Tales,Mumbai,North Indian,Butter Chicken,4,₹ 330,5%,₹ 66,₹ 0,Credit Card,Cancelled
+ORD00821,11-06-2025,16:15:00,CUST0019,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,Credit Card,Completed
+ORD00822,05-12-2025,18:30:00,CUST0284,Pasta Corner,Nagpur,Italian,Margherita Pizza,4,₹ 250,15%,₹ 150,₹ 850,Debit Card,Completed
+ORD00823,24-05-2025,18:15:00,CUST0330,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,5%,₹ 7,₹ 133,UPI,Completed
+ORD00824,29-11-2025,16:15:00,CUST0019,Pizza Point,Pune,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,Cash,Completed
+ORD00825,04-10-2025,14:15:00,CUST0160,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,2,₹ 240,10%,₹ 48,₹ 432,Cash,Completed
+ORD00826,04-10-2025,19:30:00,CUST0217,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Debit Card,Completed
+ORD00827,13-05-2025,20:30:00,CUST0064,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,3,₹ 170,15%,₹ 77,₹ 434,UPI,Completed
+ORD00828,01-05-2025,22:15:00,CUST0342,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,Credit Card,Completed
+ORD00829,24-09-2025,21:15:00,CUST0299,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,10%,₹ 38,₹ 342,UPI,Completed
+ORD00830,31-12-2025,16:45:00,CUST0218,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00831,09-07-2025,20:45:00,CUST0203,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,10%,₹ 15,₹ 135,Debit Card,Completed
+ORD00832,14-08-2025,21:45:00,CUST0084,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,5%,₹ 13,₹ 247,UPI,Completed
+ORD00833,08-03-2025,21:00:00,CUST0243,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,2,₹ 320,5%,₹ 32,₹ 608,UPI,Completed
+ORD00834,02-03-2025,19:45:00,CUST0293,Pasta Corner,Nagpur,Italian,Garlic Bread,4,₹ 120,0%,₹ 0,₹ 480,UPI,Completed
+ORD00835,06-06-2025,15:30:00,CUST0074,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,UPI,Completed
+ORD00836,06-06-2025,14:15:00,CUST0251,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,UPI,Completed
+ORD00837,23-01-2025,16:45:00,CUST0232,Pizza Point,Pune,Italian,Garlic Bread,1,₹ 120,10%,₹ 12,₹ 108,Debit Card,Completed
+ORD00838,07-11-2025,12:15:00,CUST0231,Tandoori Tales,Mumbai,North Indian,Butter Chicken,3,₹ 330,5%,₹ 50,₹ 941,Credit Card,Completed
+ORD00839,16-11-2025,20:45:00,CUST0174,Pasta Corner,Nagpur,Italian,Garlic Bread,1,₹ 120,5%,₹ 6,₹ 114,Cash,Completed
+ORD00840,26-03-2025,21:00:00,CUST0159,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,15%,₹ 66,₹ 374,Cash,Completed
+ORD00841,13-11-2025,18:00:00,CUST0097,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,10%,₹ 17,₹ 0,Credit Card,Cancelled
+ORD00842,30-09-2025,12:00:00,CUST0126,Pizza Point,Pune,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Credit Card,Completed
+ORD00843,01-10-2025,19:30:00,CUST0252,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,Debit Card,Completed
+ORD00844,01-08-2025,10:30:00,CUST0059,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00845,04-04-2025,14:00:00,CUST0348,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 219,UPI,Completed
+ORD00846,30-01-2025,14:45:00,CUST0212,Dragon Express,Wardha,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Debit Card,Completed
+ORD00847,03-03-2025,10:15:00,CUST0301,Sushi Central,Pune,Japanese,Ramen Bowl,4,₹ 310,10%,₹ 124,"₹ 1,116",UPI,Completed
+ORD00848,18-05-2025,10:30:00,CUST0034,Pizza Point,Pune,Italian,Farmhouse Pizza,4,₹ 320,5%,₹ 64,"₹ 1,216",Cash,Completed
+ORD00849,10-01-2025,14:00:00,CUST0334,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,4,₹ 240,10%,₹ 96,₹ 864,Credit Card,Completed
+ORD00850,12-02-2025,20:15:00,CUST0192,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,0%,₹ 0,₹ 260,Cash,Completed
+ORD00851,05-08-2025,18:45:00,CUST0318,Pasta Corner,Nagpur,Italian,White Sauce Pasta,2,₹ 230,5%,₹ 23,₹ 437,UPI,Completed
+ORD00852,04-09-2025,14:30:00,CUST0180,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,Credit Card,Completed
+ORD00853,01-10-2025,19:00:00,CUST0063,Curry House,Wardha,Indian,Dal Tadka,1,₹ 160,5%,₹ 8,₹ 152,Credit Card,Completed
+ORD00854,18-04-2025,19:30:00,CUST0326,Pizza Point,Pune,Italian,Garlic Bread,3,₹ 120,0%,₹ 0,₹ 360,UPI,Completed
+ORD00855,14-06-2025,15:15:00,CUST0169,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,UPI,Completed
+ORD00856,03-01-2025,10:15:00,CUST0251,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,15%,₹ 75,₹ 425,Credit Card,Completed
+ORD00857,29-11-2025,20:00:00,CUST0228,Pizza Point,Pune,Italian,Margherita Pizza,3,₹ 250,15%,₹ 113,₹ 638,Credit Card,Completed
+ORD00858,03-07-2025,16:15:00,CUST0005,The Burger Hub,Nashik,Fast Food,Wrap,3,₹ 160,15%,₹ 72,₹ 408,UPI,Completed
+ORD00859,24-04-2025,21:00:00,CUST0184,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,15%,₹ 15,₹ 85,UPI,Completed
+ORD00860,24-04-2025,13:45:00,CUST0144,Dragon Express,Wardha,Chinese,Fried Rice,3,₹ 160,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00861,23-11-2025,16:00:00,CUST0257,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,Cash,Completed
+ORD00862,17-10-2025,20:15:00,CUST0034,Pizza Point,Pune,Italian,White Sauce Pasta,2,₹ 230,0%,₹ 0,₹ 460,UPI,Completed
+ORD00863,21-05-2025,13:00:00,CUST0348,Dragon Express,Wardha,Chinese,Manchurian,3,₹ 190,15%,₹ 86,₹ 0,Cash,Returned
+ORD00864,21-08-2025,10:45:00,CUST0027,Sushi Central,Pune,Japanese,Tempura Veggies,2,₹ 260,15%,₹ 78,₹ 442,Credit Card,Completed
+ORD00865,28-07-2025,14:00:00,CUST0254,The Burger Hub,Nashik,Fast Food,Wrap,3,₹ 160,5%,₹ 24,₹ 456,UPI,Completed
+ORD00866,04-08-2025,18:45:00,CUST0100,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,UPI,Completed
+ORD00867,26-04-2025,21:45:00,CUST0101,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,5,₹ 170,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00868,19-02-2025,10:45:00,CUST0304,Sushi Central,Pune,Japanese,Veg Sushi Roll,2,₹ 280,0%,₹ 0,₹ 560,Credit Card,Completed
+ORD00869,31-08-2025,13:30:00,CUST0267,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,0%,₹ 0,₹ 140,Credit Card,Completed
+ORD00870,17-11-2025,17:00:00,CUST0018,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,0%,₹ 0,₹ 260,UPI,Completed
+ORD00871,15-08-2025,10:30:00,CUST0034,Wok & Roll,Mumbai,Chinese,Manchurian,1,₹ 190,5%,₹ 10,₹ 181,UPI,Completed
+ORD00872,15-07-2025,16:00:00,CUST0120,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,5%,₹ 12,₹ 228,Debit Card,Completed
+ORD00873,26-08-2025,22:45:00,CUST0052,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,10%,₹ 17,₹ 153,UPI,Completed
+ORD00874,28-10-2025,13:00:00,CUST0035,Spice Route,Pune,Indian,Butter Naan,2,₹ 45,10%,₹ 9,₹ 81,Cash,Completed
+ORD00875,12-05-2025,15:45:00,CUST0228,Curry House,Wardha,Indian,Veg Thali,2,₹ 180,10%,₹ 36,₹ 324,UPI,Completed
+ORD00876,09-06-2025,19:45:00,CUST0184,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,15%,₹ 38,₹ 213,UPI,Completed
+ORD00877,08-06-2025,19:30:00,CUST0266,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Cash,Completed
+ORD00878,14-10-2025,10:45:00,CUST0328,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Debit Card,Completed
+ORD00879,01-09-2025,21:45:00,CUST0297,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,Cash,Completed
+ORD00880,25-03-2025,11:45:00,CUST0254,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,0%,₹ 0,₹ 140,UPI,Completed
+ORD00881,27-08-2025,19:15:00,CUST0170,Spice Route,Pune,Indian,Veg Thali,2,₹ 180,15%,₹ 54,₹ 306,Credit Card,Completed
+ORD00882,04-01-2025,15:00:00,CUST0285,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00883,27-10-2025,22:30:00,CUST0102,Sushi Central,Pune,Japanese,Ramen Bowl,1,₹ 310,0%,₹ 0,₹ 310,UPI,Completed
+ORD00884,31-03-2025,15:15:00,CUST0091,Pasta Corner,Nagpur,Italian,White Sauce Pasta,3,₹ 230,0%,₹ 0,₹ 690,Credit Card,Completed
+ORD00885,12-03-2025,16:00:00,CUST0157,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,3,₹ 170,0%,₹ 0,₹ 510,UPI,Completed
+ORD00886,27-09-2025,22:45:00,CUST0061,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,0%,₹ 0,₹ 280,UPI,Completed
+ORD00887,13-07-2025,21:30:00,CUST0326,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,5%,₹ 12,₹ 219,UPI,Completed
+ORD00888,31-05-2025,22:15:00,CUST0323,Spice Route,Pune,Indian,Veg Thali,3,₹ 180,0%,₹ 0,₹ 540,Credit Card,Completed
+ORD00889,11-02-2025,22:45:00,CUST0034,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,1,₹ 320,10%,₹ 32,₹ 288,UPI,Completed
+ORD00890,26-08-2025,12:30:00,CUST0248,Tandoori Tales,Mumbai,North Indian,Jeera Rice,2,₹ 150,10%,₹ 30,₹ 270,Credit Card,Completed
+ORD00891,25-07-2025,20:00:00,CUST0232,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Debit Card,Completed
+ORD00892,13-07-2025,19:15:00,CUST0131,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00893,23-09-2025,15:15:00,CUST0263,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,5%,₹ 13,₹ 238,Cash,Completed
+ORD00894,29-07-2025,15:45:00,CUST0013,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,5%,₹ 17,₹ 314,UPI,Completed
+ORD00895,03-07-2025,11:30:00,CUST0280,Curry House,Wardha,Indian,Dal Tadka,2,₹ 160,10%,₹ 32,₹ 288,Cash,Completed
+ORD00896,06-02-2025,15:00:00,CUST0101,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,0%,₹ 0,₹ 280,Credit Card,Completed
+ORD00897,16-12-2025,14:15:00,CUST0279,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,0%,₹ 0,₹ 620,Debit Card,Completed
+ORD00898,27-06-2025,22:45:00,CUST0336,Spice Route,Pune,Indian,Dal Tadka,1,₹ 160,10%,₹ 16,₹ 0,UPI,Cancelled
+ORD00899,27-04-2025,13:15:00,CUST0301,Pizza Point,Pune,Italian,White Sauce Pasta,3,₹ 230,10%,₹ 69,₹ 621,Credit Card,Completed
+ORD00900,13-02-2025,15:15:00,CUST0214,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,15%,₹ 21,₹ 119,UPI,Completed
+ORD00901,23-10-2025,12:30:00,CUST0256,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,0%,₹ 0,₹ 0,Credit Card,Cancelled
+ORD00902,06-08-2025,20:45:00,CUST0276,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,1,₹ 140,15%,₹ 21,₹ 119,UPI,Completed
+ORD00903,17-01-2025,12:15:00,CUST0291,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 0,Cash,Cancelled
+ORD00904,15-04-2025,16:00:00,CUST0244,Dragon Express,Wardha,Chinese,Spring Rolls,5,₹ 130,0%,₹ 0,₹ 650,UPI,Completed
+ORD00905,05-06-2025,11:15:00,CUST0091,Dragon Express,Wardha,Chinese,Spring Rolls,2,₹ 130,10%,₹ 26,₹ 234,UPI,Completed
+ORD00906,12-04-2025,11:45:00,CUST0150,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,Cash,Completed
+ORD00907,23-09-2025,10:15:00,CUST0201,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 124,UPI,Completed
+ORD00908,02-09-2025,21:00:00,CUST0067,Wok & Roll,Mumbai,Chinese,Manchurian,2,₹ 190,0%,₹ 0,₹ 380,Debit Card,Completed
+ORD00909,07-12-2025,17:15:00,CUST0301,Sushi Central,Pune,Japanese,Ramen Bowl,3,₹ 310,0%,₹ 0,₹ 930,UPI,Completed
+ORD00910,15-03-2025,17:00:00,CUST0127,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,10%,₹ 22,₹ 198,Cash,Completed
+ORD00911,22-10-2025,10:00:00,CUST0178,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,5%,₹ 7,₹ 124,Credit Card,Completed
+ORD00912,31-03-2025,16:15:00,CUST0222,Sushi Central,Pune,Japanese,Ramen Bowl,2,₹ 310,10%,₹ 62,₹ 558,UPI,Completed
+ORD00913,23-01-2025,13:15:00,CUST0276,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,15%,₹ 38,₹ 213,UPI,Completed
+ORD00914,30-07-2025,22:00:00,CUST0054,Wok & Roll,Mumbai,Chinese,Manchurian,3,₹ 190,0%,₹ 0,₹ 0,Cash,Returned
+ORD00915,10-05-2025,13:00:00,CUST0328,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,0%,₹ 0,₹ 160,Credit Card,Completed
+ORD00916,24-07-2025,13:45:00,CUST0059,Green Bowl,Nagpur,Healthy,Fruit Bowl,1,₹ 140,0%,₹ 0,₹ 140,Credit Card,Completed
+ORD00917,26-08-2025,17:45:00,CUST0337,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,10%,₹ 24,₹ 216,UPI,Completed
+ORD00918,23-05-2025,12:15:00,CUST0052,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,10%,₹ 15,₹ 135,UPI,Completed
+ORD00919,10-12-2025,22:00:00,CUST0226,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,0%,₹ 0,₹ 130,UPI,Completed
+ORD00920,30-09-2025,13:45:00,CUST0268,Curry House,Wardha,Indian,Paneer Butter Masala,3,₹ 240,15%,₹ 108,₹ 612,Cash,Completed
+ORD00921,16-08-2025,10:00:00,CUST0104,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,5%,₹ 13,₹ 247,Debit Card,Completed
+ORD00922,09-01-2025,16:00:00,CUST0099,The Burger Hub,Nashik,Fast Food,French Fries,1,₹ 100,0%,₹ 0,₹ 0,Credit Card,Returned
+ORD00923,19-02-2025,22:15:00,CUST0213,Wok & Roll,Mumbai,Chinese,Manchurian,4,₹ 190,0%,₹ 0,₹ 760,Cash,Completed
+ORD00924,08-04-2025,19:15:00,CUST0220,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,5%,₹ 14,₹ 0,UPI,Cancelled
+ORD00925,30-03-2025,10:45:00,CUST0200,Curry House,Wardha,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,UPI,Completed
+ORD00926,23-05-2025,20:30:00,CUST0211,Curry House,Wardha,Indian,Paneer Butter Masala,2,₹ 240,0%,₹ 0,₹ 480,UPI,Completed
+ORD00927,22-02-2025,21:15:00,CUST0308,Dragon Express,Wardha,Chinese,Spring Rolls,5,₹ 130,0%,₹ 0,₹ 650,UPI,Completed
+ORD00928,22-11-2025,22:30:00,CUST0247,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,1,₹ 240,15%,₹ 36,₹ 0,UPI,Cancelled
+ORD00929,24-11-2025,21:15:00,CUST0007,Spice Route,Pune,Indian,Butter Naan,1,₹ 45,15%,₹ 7,₹ 38,UPI,Completed
+ORD00930,08-08-2025,22:15:00,CUST0071,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,0%,₹ 0,₹ 170,UPI,Completed
+ORD00931,15-04-2025,20:00:00,CUST0307,Sushi Central,Pune,Japanese,Veg Sushi Roll,1,₹ 280,15%,₹ 42,₹ 238,Debit Card,Completed
+ORD00932,12-06-2025,20:00:00,CUST0332,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,5%,₹ 11,₹ 209,Credit Card,Completed
+ORD00933,19-06-2025,15:15:00,CUST0341,Spice Route,Pune,Indian,Veg Thali,3,₹ 180,0%,₹ 0,₹ 540,Debit Card,Completed
+ORD00934,04-04-2025,17:00:00,CUST0036,Curry House,Wardha,Indian,Butter Naan,2,₹ 45,5%,₹ 5,₹ 86,Debit Card,Completed
+ORD00935,06-03-2025,11:15:00,CUST0121,Spice Route,Pune,Indian,Veg Thali,4,₹ 180,0%,₹ 0,₹ 720,Cash,Completed
+ORD00936,12-04-2025,13:45:00,CUST0156,Tandoori Tales,Mumbai,North Indian,Butter Chicken,1,₹ 330,0%,₹ 0,₹ 330,UPI,Completed
+ORD00937,04-09-2025,11:30:00,CUST0242,Green Bowl,Nagpur,Healthy,Sprout Salad,1,₹ 150,0%,₹ 0,₹ 150,UPI,Completed
+ORD00938,04-09-2025,10:45:00,CUST0154,Pizza Point,Pune,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,Cash,Completed
+ORD00939,26-08-2025,14:45:00,CUST0311,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Cash,Completed
+ORD00940,11-04-2025,12:15:00,CUST0192,The Burger Hub,Nashik,Fast Food,French Fries,2,₹ 100,10%,₹ 20,₹ 180,Cash,Completed
+ORD00941,11-07-2025,16:45:00,CUST0037,Tandoori Tales,Mumbai,North Indian,Butter Chicken,4,₹ 330,10%,₹ 132,"₹ 1,188",UPI,Completed
+ORD00942,17-10-2025,12:15:00,CUST0179,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,0%,₹ 0,₹ 240,Cash,Completed
+ORD00943,30-11-2025,16:45:00,CUST0245,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 440,UPI,Completed
+ORD00944,27-11-2025,12:30:00,CUST0076,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,15%,₹ 39,₹ 221,UPI,Completed
+ORD00945,17-02-2025,20:45:00,CUST0042,Dragon Express,Wardha,Chinese,Manchurian,1,₹ 190,10%,₹ 19,₹ 171,Cash,Completed
+ORD00946,07-08-2025,14:30:00,CUST0338,Curry House,Wardha,Indian,Butter Naan,1,₹ 45,10%,₹ 5,₹ 41,Debit Card,Completed
+ORD00947,15-02-2025,11:30:00,CUST0108,Dragon Express,Wardha,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Debit Card,Completed
+ORD00948,28-03-2025,17:00:00,CUST0214,Tandoori Tales,Mumbai,North Indian,Jeera Rice,1,₹ 150,15%,₹ 23,₹ 128,Cash,Completed
+ORD00949,01-04-2025,15:15:00,CUST0250,Sushi Central,Pune,Japanese,Tempura Veggies,1,₹ 260,0%,₹ 0,₹ 260,UPI,Completed
+ORD00950,19-04-2025,12:15:00,CUST0099,Wok & Roll,Mumbai,Chinese,Spring Rolls,2,₹ 130,0%,₹ 0,₹ 260,UPI,Completed
+ORD00951,16-11-2025,11:15:00,CUST0194,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,0%,₹ 0,₹ 660,UPI,Completed
+ORD00952,01-05-2025,17:45:00,CUST0005,Wok & Roll,Mumbai,Chinese,Fried Rice,1,₹ 160,0%,₹ 0,₹ 160,UPI,Completed
+ORD00953,25-09-2025,22:00:00,CUST0137,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,10%,₹ 24,₹ 216,Debit Card,Completed
+ORD00954,22-06-2025,15:30:00,CUST0185,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 0,Credit Card,Returned
+ORD00955,19-06-2025,22:00:00,CUST0206,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,4,₹ 290,15%,₹ 174,₹ 986,Credit Card,Completed
+ORD00956,29-09-2025,14:15:00,CUST0338,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,10%,₹ 50,₹ 450,Debit Card,Completed
+ORD00957,02-01-2025,20:30:00,CUST0024,Pizza Point,Pune,Italian,Farmhouse Pizza,2,₹ 320,0%,₹ 0,₹ 640,Debit Card,Completed
+ORD00958,06-09-2025,16:00:00,CUST0338,The Burger Hub,Nashik,Fast Food,Wrap,1,₹ 160,5%,₹ 8,₹ 152,Credit Card,Completed
+ORD00959,10-04-2025,21:15:00,CUST0259,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,10%,₹ 13,₹ 117,UPI,Completed
+ORD00960,11-12-2025,18:45:00,CUST0060,Green Bowl,Nagpur,Healthy,Quinoa Bowl,1,₹ 260,5%,₹ 13,₹ 247,Cash,Completed
+ORD00961,29-03-2025,22:00:00,CUST0015,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,15%,₹ 35,₹ 196,UPI,Completed
+ORD00962,23-04-2025,21:30:00,CUST0064,The Burger Hub,Nashik,Fast Food,Wrap,2,₹ 160,15%,₹ 48,₹ 272,Credit Card,Completed
+ORD00963,21-12-2025,15:15:00,CUST0034,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,10%,₹ 32,₹ 0,Cash,Cancelled
+ORD00964,15-10-2025,16:15:00,CUST0149,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,0%,₹ 0,₹ 660,UPI,Completed
+ORD00965,07-04-2025,21:00:00,CUST0161,Wok & Roll,Mumbai,Chinese,Fried Rice,2,₹ 160,0%,₹ 0,₹ 320,Debit Card,Completed
+ORD00966,30-10-2025,18:15:00,CUST0164,Dragon Express,Wardha,Chinese,Veg Hakka Noodles,1,₹ 170,5%,₹ 9,₹ 162,Credit Card,Completed
+ORD00967,05-01-2025,18:45:00,CUST0113,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,Cash,Completed
+ORD00968,16-03-2025,21:00:00,CUST0258,Green Bowl,Nagpur,Healthy,Sprout Salad,2,₹ 150,0%,₹ 0,₹ 300,Debit Card,Completed
+ORD00969,28-12-2025,19:45:00,CUST0254,Wok & Roll,Mumbai,Chinese,Fried Rice,5,₹ 160,0%,₹ 0,₹ 800,UPI,Completed
+ORD00970,20-06-2025,12:15:00,CUST0027,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,5,₹ 290,0%,₹ 0,"₹ 1,450",Debit Card,Completed
+ORD00971,03-06-2025,20:15:00,CUST0201,Pasta Corner,Nagpur,Italian,Farmhouse Pizza,2,₹ 320,10%,₹ 64,₹ 0,UPI,Returned
+ORD00972,20-07-2025,11:30:00,CUST0281,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,2,₹ 220,0%,₹ 0,₹ 440,UPI,Completed
+ORD00973,25-10-2025,22:00:00,CUST0156,Pasta Corner,Nagpur,Italian,Garlic Bread,2,₹ 120,15%,₹ 36,₹ 204,UPI,Completed
+ORD00974,05-09-2025,14:15:00,CUST0101,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,15%,₹ 35,₹ 196,Credit Card,Completed
+ORD00975,22-10-2025,11:15:00,CUST0348,Spice Route,Pune,Indian,Dal Tadka,2,₹ 160,5%,₹ 16,₹ 304,Credit Card,Completed
+ORD00976,31-08-2025,12:00:00,CUST0333,Spice Route,Pune,Indian,Paneer Butter Masala,1,₹ 240,10%,₹ 24,₹ 216,UPI,Completed
+ORD00977,26-07-2025,13:00:00,CUST0251,Tandoori Tales,Mumbai,North Indian,Paneer Tikka,2,₹ 240,5%,₹ 24,₹ 456,UPI,Completed
+ORD00978,12-07-2025,22:00:00,CUST0196,Dragon Express,Wardha,Chinese,Manchurian,2,₹ 190,15%,₹ 57,₹ 323,UPI,Completed
+ORD00979,01-03-2025,11:00:00,CUST0261,Green Bowl,Nagpur,Healthy,Grilled Veg Bowl,1,₹ 220,15%,₹ 33,₹ 187,UPI,Completed
+ORD00980,18-02-2025,22:15:00,CUST0223,Dragon Express,Wardha,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,UPI,Completed
+ORD00981,03-10-2025,12:45:00,CUST0202,Pasta Corner,Nagpur,Italian,Margherita Pizza,1,₹ 250,0%,₹ 0,₹ 250,Cash,Completed
+ORD00982,27-10-2025,18:00:00,CUST0338,Pizza Point,Pune,Italian,Farmhouse Pizza,1,₹ 320,0%,₹ 0,₹ 320,Debit Card,Completed
+ORD00983,17-08-2025,22:30:00,CUST0295,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,UPI,Completed
+ORD00984,18-01-2025,11:00:00,CUST0279,Pasta Corner,Nagpur,Italian,Margherita Pizza,2,₹ 250,0%,₹ 0,₹ 500,UPI,Completed
+ORD00985,23-09-2025,22:30:00,CUST0072,Spice Route,Pune,Indian,Veg Thali,1,₹ 180,5%,₹ 9,₹ 171,Cash,Completed
+ORD00986,19-09-2025,13:00:00,CUST0122,The Burger Hub,Nashik,Fast Food,Cheese Sandwich,2,₹ 140,0%,₹ 0,₹ 280,UPI,Completed
+ORD00987,21-04-2025,12:15:00,CUST0066,Pasta Corner,Nagpur,Italian,Garlic Bread,3,₹ 120,0%,₹ 0,₹ 360,Credit Card,Completed
+ORD00988,14-05-2025,16:15:00,CUST0131,Tandoori Tales,Mumbai,North Indian,Chicken Tikka,2,₹ 290,0%,₹ 0,₹ 580,Credit Card,Completed
+ORD00989,18-05-2025,20:15:00,CUST0337,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,Cash,Completed
+ORD00990,20-03-2025,15:45:00,CUST0127,Pizza Point,Pune,Italian,White Sauce Pasta,1,₹ 230,10%,₹ 23,₹ 207,UPI,Completed
+ORD00991,28-07-2025,11:30:00,CUST0171,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,2,₹ 170,0%,₹ 0,₹ 340,Credit Card,Completed
+ORD00992,20-02-2025,16:15:00,CUST0064,Pasta Corner,Nagpur,Italian,White Sauce Pasta,1,₹ 230,0%,₹ 0,₹ 230,UPI,Completed
+ORD00993,08-09-2025,11:30:00,CUST0283,Sushi Central,Pune,Japanese,Tempura Veggies,3,₹ 260,0%,₹ 0,₹ 780,UPI,Completed
+ORD00994,19-07-2025,12:30:00,CUST0273,Wok & Roll,Mumbai,Chinese,Veg Hakka Noodles,1,₹ 170,15%,₹ 26,₹ 145,Cash,Completed
+ORD00995,13-05-2025,10:15:00,CUST0194,Tandoori Tales,Mumbai,North Indian,Butter Chicken,2,₹ 330,0%,₹ 0,₹ 660,Cash,Completed
+ORD00996,24-11-2025,15:15:00,CUST0235,Sushi Central,Pune,Japanese,Veg Sushi Roll,4,₹ 280,5%,₹ 56,"₹ 1,064",UPI,Completed
+ORD00997,22-05-2025,16:15:00,CUST0157,The Burger Hub,Nashik,Fast Food,Wrap,2,₹ 160,0%,₹ 0,₹ 320,UPI,Completed
+ORD00998,09-02-2025,21:15:00,CUST0295,The Burger Hub,Nashik,Fast Food,Veg Burger,2,₹ 130,0%,₹ 0,₹ 0,UPI,Cancelled
+ORD00999,06-01-2025,16:15:00,CUST0347,Sushi Central,Pune,Japanese,Tempura Veggies,4,₹ 260,10%,₹ 104,₹ 936,Debit Card,Completed
+ORD01000,08-04-2025,21:00:00,CUST0274,Wok & Roll,Mumbai,Chinese,Spring Rolls,1,₹ 130,15%,₹ 20,₹ 111,Credit Card,Completed
