@@ -121,7 +121,7 @@ The following business questions are explored in this project:
 
 <!-- Add your dashboard screenshot here -->
 
-![Restaurant Sales Dashboard]("https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/Dashboard_Screenshot/Dashboard_Screenshot.png")
+![Restaurant Sales Dashboard](https://github.com/un-yash/Restaurant-Sales-Analysis/blob/main/Dashboard_Screenshot/Dashboard_Screenshot.png)
 
 ##  Key Insights
 
